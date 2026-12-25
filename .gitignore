@@ -1,10 +1,19 @@
 /.quarto/
-**/*.quarto_ipynb
+
 /.obsidian
-/_site
+
+# Local asset production
 /X-images_creation
+
+# drafts and working files
 *.qmd.md
 *.drafts.md
+**/*.quarto_ipynb
+
+# data files
 resources/middlep.bak.csv
-/site_libs
 resources/middlep.yml
+
+# locally rendered files
+/site_libs
+/_site
