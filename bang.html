@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="zh-hant" xml:lang="zh-hant"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>bang – 智能國師《攏中道》</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -34,19 +40,19 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e37b11587e0f598b4fc6bd0d0931c6e5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b4a2bcc77063cb4f464f3a6c25bdc7b6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-e37b11587e0f598b4fc6bd0d0931c6e5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7d9eb6cb04f89ff31b9cdaa1d8d19404.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-839d076779c9a565ccd011f080b97601.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-7d9eb6cb04f89ff31b9cdaa1d8d19404.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -96,12 +102,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 <link rel="icon" type="image/png" href="./favicon-96x96.png" sizes="96x96">
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
@@ -110,7 +110,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="manifest" href="./site.webmanifest">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -143,7 +143,7 @@ window.Quarto = {
 <link rel="stylesheet" href="emoji-fonts.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">跳至主要内容</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -166,6 +166,7 @@ window.Quarto = {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -195,13 +196,19 @@ window.Quarto = {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -296,6 +303,7 @@ window.Quarto = {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -305,6 +313,7 @@ window.Quarto = {
         return;
       const alternate = e.matches
       toggleColorMode(alternate);
+      refreshSafariScrollbar();
       localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
       toggleGiscusIfUsed(alternate, darkModeDefault);
     });
@@ -318,7 +327,7 @@ window.Quarto = {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="网站">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -329,8 +338,7 @@ window.Quarto = {
     <span class="navbar-title">智能國師《攏中道》</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="搜索"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="展开或折叠导航栏" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="展开或折叠导航栏" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -374,17 +382,18 @@ window.Quarto = {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="切换深色模式"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="切换深色模式" aria-label="切换深色模式"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="搜索"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="工具栏">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./bang.html">🪸中等強權（含分類）</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./bang.html">🪸中等強權（含分類）</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -395,11 +404,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
-      <a href="./index.html" class="sidebar-logo-link">
-      </a>
-      </div>
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="区域">
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
         <div id="quarto-search" class="" title="搜索"></div>
@@ -411,9 +416,9 @@ window.Quarto = {
       <div class="sidebar-item-container"> 
             <a href="./index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">🛖首頁</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" role="navigation" aria-expanded="true" aria-label="展开或折叠此栏">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="true" aria-label="展开或折叠此栏: 🛖首頁">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
       </div>
       <ul id="" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -428,9 +433,9 @@ window.Quarto = {
       <div class="sidebar-item-container"> 
             <a href="./experts/index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">🤓專家國師（智庫）</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" role="navigation" aria-expanded="true" aria-label="展开或折叠此栏">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="true" aria-label="展开或折叠此栏: 🤓專家國師（智庫）">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
       </div>
       <ul id="" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -451,9 +456,9 @@ window.Quarto = {
       <div class="sidebar-item-container"> 
             <a href="./bang.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">🪸中等強權（含分類）</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" role="navigation" aria-expanded="true" aria-label="展开或折叠此栏">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="true" aria-label="展开或折叠此栏: 🪸中等強權（含分類）">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
       </div>
       <ul id="" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -484,13 +489,10 @@ window.Quarto = {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">🌐《攏中道五慧》</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="展开或折叠此栏">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">🌐《攏中道五慧》</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./middlep/index.html" class="sidebar-item-text sidebar-link">
@@ -541,7 +543,7 @@ window.Quarto = {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">〜📖本頁章節目錄📑〜</h2>
    
   <ul>
@@ -553,7 +555,7 @@ window.Quarto = {
 </nav>
     <h5 class="quarto-listing-category-title">分类</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">全部 <span class="quarto-category-count">(4)</span></div><div class="category" data-category="JUYwJTlGJThDJThEMDMwJUU2JTlEJUIxJUU0JUJBJTlF">🌍030東亞 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUYwJTlGJThDJThEMTQyJUU0JUJBJTlFJUU2JUI0JUIy">🌍142亞洲 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUYwJTlGJThDJThEMTUwJUU2JUFEJTkwJUU2JUI0JUIy">🌍150歐洲 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUYwJTlGJThDJThEMTUxJUU2JTlEJUIxJUU2JUFEJTkw">🌍151東歐 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUYwJTlGJThDJThGMDMwJUU2JTlEJUIxJUU0JUJBJTlF">🌏030東亞 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUYwJTlGJThDJThGMTQyJUU0JUJBJTlFJUU2JUI0JUIy">🌏142亞洲 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUYwJTlGJThDJTkwQVBFQw==">🌐APEC <span class="quarto-category-count">(3)</span></div><div class="category" data-category="JUYwJTlGJThDJTkwRzIw">🌐G20 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUYwJTlGJThDJTkwRzc=">🌐G7 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUYwJTlGJThDJTkwT0VDRA==">🌐OECD <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUYwJTlGJThDJTkwJUU2JUFEJTkwJUU3JTlCJTlGJUYwJTlGJTg3JUFBJUYwJTlGJTg3JUJB">🌐歐盟🇪🇺 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUYwJTlGJTkyJUFBJUU0JUI4JUFEJUU0JUI4JThBJUU1JUJDJUI3JUU2JUFDJThBJUUyJThGJUFC">💪中上強權⏫ <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUYwJTlGJTkyJUFBJUU0JUI4JUFEJUU1JTlDJUIwJUU1JUJDJUI3JUU2JUFDJThBJUYwJTlGJTk3JUJBJUVGJUI4JThG">💪中地強權🗺️ <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUYwJTlGJTkyJUFBJUU0JUI4JUFEJUU5JTk3JTlDJUU1JUJDJUI3JUU2JUFDJThBJUYwJTlGJTk0JTkx">💪中關強權🔑 <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
@@ -587,8 +589,8 @@ window.Quarto = {
     </div>
 </div>
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="JUYwJTlGJThDJThGMDMwJUU2JTlEJUIxJUU0JUJBJTlFJTJDJUYwJTlGJThDJThGMTQyJUU0JUJBJTlFJUU2JUI0JUIyJTJDJUYwJTlGJThDJTkwRzclMkMlRjAlOUYlOEMlOTBHMjAlMkMlRjAlOUYlOEMlOTBBUEVDJTJDJUYwJTlGJTkyJUFBJUU0JUI4JUFEJUU0JUI4JThBJUU1JUJDJUI3JUU2JUFDJThBJUUyJThGJUFC" data-listing-date-sort="1761350400000" data-listing-file-modified-sort="1762307751103" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="177">
-<a href="./bang-JPN.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="0" data-categories="JUYwJTlGJThDJThGMDMwJUU2JTlEJUIxJUU0JUJBJTlFJTJDJUYwJTlGJThDJThGMTQyJUU0JUJBJTlFJUU2JUI0JUIyJTJDJUYwJTlGJThDJTkwRzclMkMlRjAlOUYlOEMlOTBHMjAlMkMlRjAlOUYlOEMlOTBBUEVDJTJDJUYwJTlGJTkyJUFBJUU0JUI4JUFEJUU0JUI4JThBJUU1JUJDJUI3JUU2JUFDJThBJUUyJThGJUFC" data-listing-date-sort="1761350400000" data-listing-file-modified-sort="1798170870113" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="177">
+<a href="./bang-JPN.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="./images/waved/emoji_u1f1ef_1f1f5.svg" class="thumbnail-image card-img" style="height: 150px;">
@@ -597,7 +599,7 @@ window.Quarto = {
 <h5 class="no-anchor card-title listing-title">
 🇯🇵 關於日本 JPN
 </h5>
-<div class="card-text listing-description delink">
+<div class="card-text listing-description">
 <p>🇯🇵日本是東亞群島國家、世界第三大經濟體（是 G7、G20 和 APEC 的成員），有受過高等教育且勤奮的勞動力、高超的技術實力以及極具競爭力的出口部門。本文分析日本在 2025 年於安全、國防與經濟領域的關鍵轉變。</p>
 </div>
 <table class="card-other-values">
@@ -624,8 +626,8 @@ JP
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="JUYwJTlGJThDJThGMDMwJUU2JTlEJUIxJUU0JUJBJTlFJTJDJUYwJTlGJThDJThGMTQyJUU0JUJBJTlFJUU2JUI0JUIyJTJDJUYwJTlGJThDJTkwQVBFQyUyQyVGMCU5RiU4QyU5MEcyMCUyQyVGMCU5RiU4QyU5ME9FQ0QlMkMlRjAlOUYlOTIlQUElRTQlQjglQUQlRTUlOUMlQjAlRTUlQkMlQjclRTYlQUMlOEElRjAlOUYlOTclQkElRUYlQjglOEY=" data-listing-date-sort="1761350400000" data-listing-file-modified-sort="1762307751103" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="310">
-<a href="./bang-KOR.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="1" data-categories="JUYwJTlGJThDJThGMDMwJUU2JTlEJUIxJUU0JUJBJTlFJTJDJUYwJTlGJThDJThGMTQyJUU0JUJBJTlFJUU2JUI0JUIyJTJDJUYwJTlGJThDJTkwQVBFQyUyQyVGMCU5RiU4QyU5MEcyMCUyQyVGMCU5RiU4QyU5ME9FQ0QlMkMlRjAlOUYlOTIlQUElRTQlQjglQUQlRTUlOUMlQjAlRTUlQkMlQjclRTYlQUMlOEElRjAlOUYlOTclQkElRUYlQjglOEY=" data-listing-date-sort="1761350400000" data-listing-file-modified-sort="1798170870113" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="310">
+<a href="./bang-KOR.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="./images/waved/emoji_u1f1f0_1f1f7.svg" class="thumbnail-image card-img" style="height: 150px;">
@@ -634,7 +636,7 @@ JP
 <h5 class="no-anchor card-title listing-title">
 🇰🇷 關於韓國 KOR
 </h5>
-<div class="card-text listing-description delink">
+<div class="card-text listing-description">
 <p>🇰🇷 韓國為東亞經濟與科技強國，憑藉半導體、汽車與造船等產業成為全球供應鏈要角。本文說明韓國的基本面、近代演進與截至 2025 年在安全、經濟與外交上的關鍵轉變，包括俄烏戰爭帶來的戰略教訓。</p>
 </div>
 <table class="card-other-values">
@@ -661,8 +663,8 @@ KR
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="JUYwJTlGJThDJThEMTUxJUU2JTlEJUIxJUU2JUFEJTkwJTJDJUYwJTlGJThDJThEMTUwJUU2JUFEJTkwJUU2JUI0JUIyJTJDJUYwJTlGJThDJTkwJUU2JUFEJTkwJUU3JTlCJTlGJUYwJTlGJTg3JUFBJUYwJTlGJTg3JUJBJTJDJUYwJTlGJTkyJUFBJUU0JUI4JUFEJUU1JTlDJUIwJUU1JUJDJUI3JUU2JUFDJThBJUYwJTlGJTk3JUJBJUVGJUI4JThG" data-listing-date-sort="1761350400000" data-listing-file-modified-sort="1762307751103" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="245">
-<a href="./bang-POL.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="2" data-categories="JUYwJTlGJThDJThEMTUxJUU2JTlEJUIxJUU2JUFEJTkwJTJDJUYwJTlGJThDJThEMTUwJUU2JUFEJTkwJUU2JUI0JUIyJTJDJUYwJTlGJThDJTkwJUU2JUFEJTkwJUU3JTlCJTlGJUYwJTlGJTg3JUFBJUYwJTlGJTg3JUJBJTJDJUYwJTlGJTkyJUFBJUU0JUI4JUFEJUU1JTlDJUIwJUU1JUJDJUI3JUU2JUFDJThBJUYwJTlGJTk3JUJBJUVGJUI4JThG" data-listing-date-sort="1761350400000" data-listing-file-modified-sort="1798170870113" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="245">
+<a href="./bang-POL.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="./images/waved/emoji_u1f1f5_1f1f1.svg" class="thumbnail-image card-img" style="height: 150px;">
@@ -671,7 +673,7 @@ KR
 <h5 class="no-anchor card-title listing-title">
 🇵🇱關於波蘭
 </h5>
-<div class="card-text listing-description delink">
+<div class="card-text listing-description">
 <p>🇵🇱 波蘭自 1989–1990 年的民主化浪潮結束共產時代，1999 年加入北約、2004 年加入歐盟，近年因俄烏戰爭與區域安全壓力而加速軍備現代化與能源與基礎設施戰略布局。本文檢視波蘭在 2025 年的地緣政治定位、國防與經濟轉型。</p>
 </div>
 <table class="card-other-values">
@@ -698,8 +700,8 @@ PL
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-categories="JUYwJTlGJThDJThEMDMwJUU2JTlEJUIxJUU0JUJBJTlFJTJDJUYwJTlGJThDJThEMTQyJUU0JUJBJTlFJUU2JUI0JUIyJTJDJUYwJTlGJThDJTkwQVBFQyUyQyVGMCU5RiU5MiVBQSVFNCVCOCVBRCVFOSU5NyU5QyVFNSVCQyVCNyVFNiVBQyU4QSVGMCU5RiU5NCU5MQ==" data-listing-date-sort="1761350400000" data-listing-file-modified-sort="1762307751103" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="193">
-<a href="./bang-TWN.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="3" data-categories="JUYwJTlGJThDJThEMDMwJUU2JTlEJUIxJUU0JUJBJTlFJTJDJUYwJTlGJThDJThEMTQyJUU0JUJBJTlFJUU2JUI0JUIyJTJDJUYwJTlGJThDJTkwQVBFQyUyQyVGMCU5RiU5MiVBQSVFNCVCOCVBRCVFOSU5NyU5QyVFNSVCQyVCNyVFNiVBQyU4QSVGMCU5RiU5NCU5MQ==" data-listing-date-sort="1761350400000" data-listing-file-modified-sort="1798170870113" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="193">
+<a href="./bang-TWN.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="./images/waved/emoji_u1f1f9_1f1fc.svg" class="thumbnail-image card-img" style="height: 150px;">
@@ -708,7 +710,7 @@ PL
 <h5 class="no-anchor card-title listing-title">
 🇹🇼 關於臺灣 TWN
 </h5>
-<div class="card-text listing-description delink">
+<div class="card-text listing-description">
 <p>🇹🇼臺灣是全球半導體製造核心，地處第一島鏈關鍵位置。本文分析臺灣在 2025 年於安全、科技、經濟與國際關係上的關鍵轉變。</p>
 </div>
 <table class="card-other-values">
@@ -742,15 +744,50 @@ TW
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "切换深色模式");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "切换深色模式");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -824,12 +861,13 @@ TW
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/mid\.frmai\.life");
+        var filterRegex = new RegExp("https:\/\/midpwr\.footprints\.cv");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -838,8 +876,69 @@ TW
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -853,6 +952,7 @@ TW
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1015,44 +1115,54 @@ TW
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1150,6 +1260,9 @@ TW
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"可滚动的代码","output":"可滚动的输出"};
   </script>
 </div> <!-- /content -->
 

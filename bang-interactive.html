@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="zh-hant" xml:lang="zh-hant"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>bang-interactive – 智能國師《攏中道》</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -32,19 +38,19 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e37b11587e0f598b4fc6bd0d0931c6e5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b4a2bcc77063cb4f464f3a6c25bdc7b6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-e37b11587e0f598b4fc6bd0d0931c6e5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7d9eb6cb04f89ff31b9cdaa1d8d19404.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-839d076779c9a565ccd011f080b97601.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-7d9eb6cb04f89ff31b9cdaa1d8d19404.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -86,7 +92,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="emoji-fonts.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">跳至主要内容</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -109,6 +115,7 @@ ul.task-list li input[type="checkbox"] {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -138,13 +145,19 @@ ul.task-list li input[type="checkbox"] {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -239,6 +252,7 @@ ul.task-list li input[type="checkbox"] {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -248,6 +262,7 @@ ul.task-list li input[type="checkbox"] {
         return;
       const alternate = e.matches
       toggleColorMode(alternate);
+      refreshSafariScrollbar();
       localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
       toggleGiscusIfUsed(alternate, darkModeDefault);
     });
@@ -261,7 +276,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="网站">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -272,8 +287,7 @@ ul.task-list li input[type="checkbox"] {
     <span class="navbar-title">智能國師《攏中道》</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="搜索"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="展开或折叠导航栏" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="展开或折叠导航栏" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -317,17 +331,18 @@ ul.task-list li input[type="checkbox"] {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="切换深色模式"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="切换深色模式" aria-label="切换深色模式"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="搜索"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="工具栏">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./bang-interactive.html">🫨中等強權（可視化）</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./bang-interactive.html">🫨中等強權（可視化）</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -338,11 +353,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
-      <a href="./index.html" class="sidebar-logo-link">
-      </a>
-      </div>
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="区域">
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
         <div id="quarto-search" class="" title="搜索"></div>
@@ -354,9 +365,9 @@ ul.task-list li input[type="checkbox"] {
       <div class="sidebar-item-container"> 
             <a href="./index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">🛖首頁</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" role="navigation" aria-expanded="true" aria-label="展开或折叠此栏">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="true" aria-label="展开或折叠此栏: 🛖首頁">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
       </div>
       <ul id="" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -371,9 +382,9 @@ ul.task-list li input[type="checkbox"] {
       <div class="sidebar-item-container"> 
             <a href="./experts/index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">🤓專家國師（智庫）</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" role="navigation" aria-expanded="true" aria-label="展开或折叠此栏">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="true" aria-label="展开或折叠此栏: 🤓專家國師（智庫）">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
       </div>
       <ul id="" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -394,9 +405,9 @@ ul.task-list li input[type="checkbox"] {
       <div class="sidebar-item-container"> 
             <a href="./bang.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">🪸中等強權（含分類）</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" role="navigation" aria-expanded="true" aria-label="展开或折叠此栏">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="true" aria-label="展开或折叠此栏: 🪸中等強權（含分類）">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
       </div>
       <ul id="" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -427,13 +438,10 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">🌐《攏中道五慧》</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="展开或折叠此栏">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">🌐《攏中道五慧》</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./middlep/index.html" class="sidebar-item-text sidebar-link">
@@ -484,7 +492,7 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">〜📖本頁章節目錄📑〜</h2>
    
   <ul>
@@ -497,7 +505,7 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
@@ -560,8 +568,8 @@ const GLOBE_CONFIG = {
     CLOSE_DISTANCE:  200 * 1.2,   // ~240
     // Resource URLs
     TOPO_URL: "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
-    ISO_MAP_URL: "https://mid.frmai.life/resources/iso_map.json",
-    SAT_TEXTURE_URL: "https://mid.frmai.life/images/earth-blue-marble-maritime.png",
+    ISO_MAP_URL: "https://midpwr.footprints.cv/resources/iso_map.json",
+    SAT_TEXTURE_URL: "https://midpwr.footprints.cv/images/earth-blue-marble-maritime.png",
     //TOPO_URL: "https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson",
 };
 
@@ -1248,435 +1256,435 @@ window.addEventListener('DOMContentLoaded', () => {
 <style type="text/css">
 </style>
 
-<div id="T_10ade" class="dataframe table table-striped table-hover do-not-create-environment quarto-float quarto-figure quarto-figure-center anchored" data-quarto-postprocess="true">
+<div id="T_a1b91" class="dataframe table table-striped table-hover quarto-float quarto-figure quarto-figure-center anchored" data-quarto-postprocess="true">
 <figure class="quarto-float quarto-subfloat-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-tbl" id="T_10ade-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-tbl" id="T_a1b91-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (a) 全球中等強權表〜🗳政治體制與國際組織
 </figcaption>
-<div aria-describedby="T_10ade-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table id="T_10ade" class="dataframe table table-striped table-hover do-not-create-environment caption-top table-sm small">
+<div aria-describedby="T_a1b91-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table id="T_a1b91" class="dataframe table table-striped table-hover caption-top table-sm small">
 <thead>
 <tr class="header">
 <th class="blank level0" data-quarto-table-cell-role="th">&nbsp;</th>
-<th id="T_10ade_level0_col0" class="col_heading level0 col0" data-quarto-table-cell-role="th">權力區</th>
-<th id="T_10ade_level0_col1" class="col_heading level0 col1" data-quarto-table-cell-role="th">🗳政治體制</th>
-<th id="T_10ade_level0_col2" class="col_heading level0 col2" data-quarto-table-cell-role="th">旗</th>
-<th id="T_10ade_level0_col3" class="col_heading level0 col3" data-quarto-table-cell-role="th">中文名</th>
-<th id="T_10ade_level0_col4" class="col_heading level0 col4" data-quarto-table-cell-role="th">🌐APEC</th>
-<th id="T_10ade_level0_col5" class="col_heading level0 col5" data-quarto-table-cell-role="th">🌐G20</th>
-<th id="T_10ade_level0_col6" class="col_heading level0 col6" data-quarto-table-cell-role="th">🌐OECD</th>
-<th id="T_10ade_level0_col7" class="col_heading level0 col7" data-quarto-table-cell-role="th">ISO2</th>
-<th id="T_10ade_level0_col8" class="col_heading level0 col8" data-quarto-table-cell-role="th">ISO3</th>
+<th id="T_a1b91_level0_col0" class="col_heading level0 col0" data-quarto-table-cell-role="th">權力區</th>
+<th id="T_a1b91_level0_col1" class="col_heading level0 col1" data-quarto-table-cell-role="th">🗳政治體制</th>
+<th id="T_a1b91_level0_col2" class="col_heading level0 col2" data-quarto-table-cell-role="th">旗</th>
+<th id="T_a1b91_level0_col3" class="col_heading level0 col3" data-quarto-table-cell-role="th">中文名</th>
+<th id="T_a1b91_level0_col4" class="col_heading level0 col4" data-quarto-table-cell-role="th">🌐APEC</th>
+<th id="T_a1b91_level0_col5" class="col_heading level0 col5" data-quarto-table-cell-role="th">🌐G20</th>
+<th id="T_a1b91_level0_col6" class="col_heading level0 col6" data-quarto-table-cell-role="th">🌐OECD</th>
+<th id="T_a1b91_level0_col7" class="col_heading level0 col7" data-quarto-table-cell-role="th">ISO2</th>
+<th id="T_a1b91_level0_col8" class="col_heading level0 col8" data-quarto-table-cell-role="th">ISO3</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<th id="T_10ade_level0_row0" class="row_heading level0 row0" data-quarto-table-cell-role="th">0</th>
-<td id="T_10ade_row0_col0" class="data row0 col0">🔑中關</td>
-<td id="T_10ade_row0_col1" class="data row0 col1">完全民主</td>
-<td id="T_10ade_row0_col2" class="data row0 col2">🇹🇼</td>
-<td id="T_10ade_row0_col3" class="data row0 col3">臺灣</td>
-<td id="T_10ade_row0_col4" class="data row0 col4">True</td>
-<td id="T_10ade_row0_col5" class="data row0 col5">False</td>
-<td id="T_10ade_row0_col6" class="data row0 col6">False</td>
-<td id="T_10ade_row0_col7" class="data row0 col7">TW</td>
-<td id="T_10ade_row0_col8" class="data row0 col8">TWN</td>
+<th id="T_a1b91_level0_row0" class="row_heading level0 row0" data-quarto-table-cell-role="th">0</th>
+<td id="T_a1b91_row0_col0" class="data row0 col0">🔑中關</td>
+<td id="T_a1b91_row0_col1" class="data row0 col1">完全民主</td>
+<td id="T_a1b91_row0_col2" class="data row0 col2">🇹🇼</td>
+<td id="T_a1b91_row0_col3" class="data row0 col3">臺灣</td>
+<td id="T_a1b91_row0_col4" class="data row0 col4">True</td>
+<td id="T_a1b91_row0_col5" class="data row0 col5">False</td>
+<td id="T_a1b91_row0_col6" class="data row0 col6">False</td>
+<td id="T_a1b91_row0_col7" class="data row0 col7">TW</td>
+<td id="T_a1b91_row0_col8" class="data row0 col8">TWN</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row1" class="row_heading level0 row1" data-quarto-table-cell-role="th">1</th>
-<td id="T_10ade_row1_col0" class="data row1 col0">🔑中關</td>
-<td id="T_10ade_row1_col1" class="data row1 col1">選舉式民主</td>
-<td id="T_10ade_row1_col2" class="data row1 col2">🇸🇬</td>
-<td id="T_10ade_row1_col3" class="data row1 col3">新加坡</td>
-<td id="T_10ade_row1_col4" class="data row1 col4">True</td>
-<td id="T_10ade_row1_col5" class="data row1 col5">False</td>
-<td id="T_10ade_row1_col6" class="data row1 col6">False</td>
-<td id="T_10ade_row1_col7" class="data row1 col7">SG</td>
-<td id="T_10ade_row1_col8" class="data row1 col8">SGP</td>
+<th id="T_a1b91_level0_row1" class="row_heading level0 row1" data-quarto-table-cell-role="th">1</th>
+<td id="T_a1b91_row1_col0" class="data row1 col0">🔑中關</td>
+<td id="T_a1b91_row1_col1" class="data row1 col1">選舉式民主</td>
+<td id="T_a1b91_row1_col2" class="data row1 col2">🇸🇬</td>
+<td id="T_a1b91_row1_col3" class="data row1 col3">新加坡</td>
+<td id="T_a1b91_row1_col4" class="data row1 col4">True</td>
+<td id="T_a1b91_row1_col5" class="data row1 col5">False</td>
+<td id="T_a1b91_row1_col6" class="data row1 col6">False</td>
+<td id="T_a1b91_row1_col7" class="data row1 col7">SG</td>
+<td id="T_a1b91_row1_col8" class="data row1 col8">SGP</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row2" class="row_heading level0 row2" data-quarto-table-cell-role="th">2</th>
-<td id="T_10ade_row2_col0" class="data row2 col0">🔑中關</td>
-<td id="T_10ade_row2_col1" class="data row2 col1">完全民主</td>
-<td id="T_10ade_row2_col2" class="data row2 col2">🇳🇱</td>
-<td id="T_10ade_row2_col3" class="data row2 col3">荷蘭</td>
-<td id="T_10ade_row2_col4" class="data row2 col4">False</td>
-<td id="T_10ade_row2_col5" class="data row2 col5">False</td>
-<td id="T_10ade_row2_col6" class="data row2 col6">True</td>
-<td id="T_10ade_row2_col7" class="data row2 col7">NL</td>
-<td id="T_10ade_row2_col8" class="data row2 col8">NLD</td>
+<th id="T_a1b91_level0_row2" class="row_heading level0 row2" data-quarto-table-cell-role="th">2</th>
+<td id="T_a1b91_row2_col0" class="data row2 col0">🔑中關</td>
+<td id="T_a1b91_row2_col1" class="data row2 col1">完全民主</td>
+<td id="T_a1b91_row2_col2" class="data row2 col2">🇳🇱</td>
+<td id="T_a1b91_row2_col3" class="data row2 col3">荷蘭</td>
+<td id="T_a1b91_row2_col4" class="data row2 col4">False</td>
+<td id="T_a1b91_row2_col5" class="data row2 col5">False</td>
+<td id="T_a1b91_row2_col6" class="data row2 col6">True</td>
+<td id="T_a1b91_row2_col7" class="data row2 col7">NL</td>
+<td id="T_a1b91_row2_col8" class="data row2 col8">NLD</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row3" class="row_heading level0 row3" data-quarto-table-cell-role="th">3</th>
-<td id="T_10ade_row3_col0" class="data row3 col0">🔑中關</td>
-<td id="T_10ade_row3_col1" class="data row3 col1">完全民主</td>
-<td id="T_10ade_row3_col2" class="data row3 col2">🇫🇮</td>
-<td id="T_10ade_row3_col3" class="data row3 col3">芬蘭</td>
-<td id="T_10ade_row3_col4" class="data row3 col4">False</td>
-<td id="T_10ade_row3_col5" class="data row3 col5">False</td>
-<td id="T_10ade_row3_col6" class="data row3 col6">True</td>
-<td id="T_10ade_row3_col7" class="data row3 col7">FI</td>
-<td id="T_10ade_row3_col8" class="data row3 col8">FIN</td>
+<th id="T_a1b91_level0_row3" class="row_heading level0 row3" data-quarto-table-cell-role="th">3</th>
+<td id="T_a1b91_row3_col0" class="data row3 col0">🔑中關</td>
+<td id="T_a1b91_row3_col1" class="data row3 col1">完全民主</td>
+<td id="T_a1b91_row3_col2" class="data row3 col2">🇫🇮</td>
+<td id="T_a1b91_row3_col3" class="data row3 col3">芬蘭</td>
+<td id="T_a1b91_row3_col4" class="data row3 col4">False</td>
+<td id="T_a1b91_row3_col5" class="data row3 col5">False</td>
+<td id="T_a1b91_row3_col6" class="data row3 col6">True</td>
+<td id="T_a1b91_row3_col7" class="data row3 col7">FI</td>
+<td id="T_a1b91_row3_col8" class="data row3 col8">FIN</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row4" class="row_heading level0 row4" data-quarto-table-cell-role="th">4</th>
-<td id="T_10ade_row4_col0" class="data row4 col0">🔑中關</td>
-<td id="T_10ade_row4_col1" class="data row4 col1">選舉式民主</td>
-<td id="T_10ade_row4_col2" class="data row4 col2">🇺🇦</td>
-<td id="T_10ade_row4_col3" class="data row4 col3">烏克蘭</td>
-<td id="T_10ade_row4_col4" class="data row4 col4">False</td>
-<td id="T_10ade_row4_col5" class="data row4 col5">False</td>
-<td id="T_10ade_row4_col6" class="data row4 col6">False</td>
-<td id="T_10ade_row4_col7" class="data row4 col7">UA</td>
-<td id="T_10ade_row4_col8" class="data row4 col8">UKR</td>
+<th id="T_a1b91_level0_row4" class="row_heading level0 row4" data-quarto-table-cell-role="th">4</th>
+<td id="T_a1b91_row4_col0" class="data row4 col0">🔑中關</td>
+<td id="T_a1b91_row4_col1" class="data row4 col1">選舉式民主</td>
+<td id="T_a1b91_row4_col2" class="data row4 col2">🇺🇦</td>
+<td id="T_a1b91_row4_col3" class="data row4 col3">烏克蘭</td>
+<td id="T_a1b91_row4_col4" class="data row4 col4">False</td>
+<td id="T_a1b91_row4_col5" class="data row4 col5">False</td>
+<td id="T_a1b91_row4_col6" class="data row4 col6">False</td>
+<td id="T_a1b91_row4_col7" class="data row4 col7">UA</td>
+<td id="T_a1b91_row4_col8" class="data row4 col8">UKR</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row5" class="row_heading level0 row5" data-quarto-table-cell-role="th">5</th>
-<td id="T_10ade_row5_col0" class="data row5 col0">🔑中關</td>
-<td id="T_10ade_row5_col1" class="data row5 col1">完全民主</td>
-<td id="T_10ade_row5_col2" class="data row5 col2">🇳🇴</td>
-<td id="T_10ade_row5_col3" class="data row5 col3">挪威</td>
-<td id="T_10ade_row5_col4" class="data row5 col4">False</td>
-<td id="T_10ade_row5_col5" class="data row5 col5">False</td>
-<td id="T_10ade_row5_col6" class="data row5 col6">True</td>
-<td id="T_10ade_row5_col7" class="data row5 col7">NO</td>
-<td id="T_10ade_row5_col8" class="data row5 col8">NOR</td>
+<th id="T_a1b91_level0_row5" class="row_heading level0 row5" data-quarto-table-cell-role="th">5</th>
+<td id="T_a1b91_row5_col0" class="data row5 col0">🔑中關</td>
+<td id="T_a1b91_row5_col1" class="data row5 col1">完全民主</td>
+<td id="T_a1b91_row5_col2" class="data row5 col2">🇳🇴</td>
+<td id="T_a1b91_row5_col3" class="data row5 col3">挪威</td>
+<td id="T_a1b91_row5_col4" class="data row5 col4">False</td>
+<td id="T_a1b91_row5_col5" class="data row5 col5">False</td>
+<td id="T_a1b91_row5_col6" class="data row5 col6">True</td>
+<td id="T_a1b91_row5_col7" class="data row5 col7">NO</td>
+<td id="T_a1b91_row5_col8" class="data row5 col8">NOR</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row6" class="row_heading level0 row6" data-quarto-table-cell-role="th">6</th>
-<td id="T_10ade_row6_col0" class="data row6 col0">🔑中關</td>
-<td id="T_10ade_row6_col1" class="data row6 col1">實質民主</td>
-<td id="T_10ade_row6_col2" class="data row6 col2">🇮🇱</td>
-<td id="T_10ade_row6_col3" class="data row6 col3">以色列</td>
-<td id="T_10ade_row6_col4" class="data row6 col4">False</td>
-<td id="T_10ade_row6_col5" class="data row6 col5">False</td>
-<td id="T_10ade_row6_col6" class="data row6 col6">True</td>
-<td id="T_10ade_row6_col7" class="data row6 col7">IL</td>
-<td id="T_10ade_row6_col8" class="data row6 col8">ISR</td>
+<th id="T_a1b91_level0_row6" class="row_heading level0 row6" data-quarto-table-cell-role="th">6</th>
+<td id="T_a1b91_row6_col0" class="data row6 col0">🔑中關</td>
+<td id="T_a1b91_row6_col1" class="data row6 col1">實質民主</td>
+<td id="T_a1b91_row6_col2" class="data row6 col2">🇮🇱</td>
+<td id="T_a1b91_row6_col3" class="data row6 col3">以色列</td>
+<td id="T_a1b91_row6_col4" class="data row6 col4">False</td>
+<td id="T_a1b91_row6_col5" class="data row6 col5">False</td>
+<td id="T_a1b91_row6_col6" class="data row6 col6">True</td>
+<td id="T_a1b91_row6_col7" class="data row6 col7">IL</td>
+<td id="T_a1b91_row6_col8" class="data row6 col8">ISR</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row7" class="row_heading level0 row7" data-quarto-table-cell-role="th">7</th>
-<td id="T_10ade_row7_col0" class="data row7 col0">🔑中關</td>
-<td id="T_10ade_row7_col1" class="data row7 col1">非選舉威權</td>
-<td id="T_10ade_row7_col2" class="data row7 col2">🇰🇵</td>
-<td id="T_10ade_row7_col3" class="data row7 col3">北韓</td>
-<td id="T_10ade_row7_col4" class="data row7 col4">False</td>
-<td id="T_10ade_row7_col5" class="data row7 col5">False</td>
-<td id="T_10ade_row7_col6" class="data row7 col6">False</td>
-<td id="T_10ade_row7_col7" class="data row7 col7">KP</td>
-<td id="T_10ade_row7_col8" class="data row7 col8">PRK</td>
+<th id="T_a1b91_level0_row7" class="row_heading level0 row7" data-quarto-table-cell-role="th">7</th>
+<td id="T_a1b91_row7_col0" class="data row7 col0">🔑中關</td>
+<td id="T_a1b91_row7_col1" class="data row7 col1">非選舉威權</td>
+<td id="T_a1b91_row7_col2" class="data row7 col2">🇰🇵</td>
+<td id="T_a1b91_row7_col3" class="data row7 col3">北韓</td>
+<td id="T_a1b91_row7_col4" class="data row7 col4">False</td>
+<td id="T_a1b91_row7_col5" class="data row7 col5">False</td>
+<td id="T_a1b91_row7_col6" class="data row7 col6">False</td>
+<td id="T_a1b91_row7_col7" class="data row7 col7">KP</td>
+<td id="T_a1b91_row7_col8" class="data row7 col8">PRK</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row8" class="row_heading level0 row8" data-quarto-table-cell-role="th">8</th>
-<td id="T_10ade_row8_col0" class="data row8 col0">🔑中關</td>
-<td id="T_10ade_row8_col1" class="data row8 col1">混合威權</td>
-<td id="T_10ade_row8_col2" class="data row8 col2">🇮🇷</td>
-<td id="T_10ade_row8_col3" class="data row8 col3">伊朗</td>
-<td id="T_10ade_row8_col4" class="data row8 col4">False</td>
-<td id="T_10ade_row8_col5" class="data row8 col5">False</td>
-<td id="T_10ade_row8_col6" class="data row8 col6">False</td>
-<td id="T_10ade_row8_col7" class="data row8 col7">IR</td>
-<td id="T_10ade_row8_col8" class="data row8 col8">IRN</td>
+<th id="T_a1b91_level0_row8" class="row_heading level0 row8" data-quarto-table-cell-role="th">8</th>
+<td id="T_a1b91_row8_col0" class="data row8 col0">🔑中關</td>
+<td id="T_a1b91_row8_col1" class="data row8 col1">混合威權</td>
+<td id="T_a1b91_row8_col2" class="data row8 col2">🇮🇷</td>
+<td id="T_a1b91_row8_col3" class="data row8 col3">伊朗</td>
+<td id="T_a1b91_row8_col4" class="data row8 col4">False</td>
+<td id="T_a1b91_row8_col5" class="data row8 col5">False</td>
+<td id="T_a1b91_row8_col6" class="data row8 col6">False</td>
+<td id="T_a1b91_row8_col7" class="data row8 col7">IR</td>
+<td id="T_a1b91_row8_col8" class="data row8 col8">IRN</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row9" class="row_heading level0 row9" data-quarto-table-cell-role="th">9</th>
-<td id="T_10ade_row9_col0" class="data row9 col0">🔑中關</td>
-<td id="T_10ade_row9_col1" class="data row9 col1">完全民主</td>
-<td id="T_10ade_row9_col2" class="data row9 col2">🇮🇪</td>
-<td id="T_10ade_row9_col3" class="data row9 col3">愛爾蘭</td>
-<td id="T_10ade_row9_col4" class="data row9 col4">False</td>
-<td id="T_10ade_row9_col5" class="data row9 col5">False</td>
-<td id="T_10ade_row9_col6" class="data row9 col6">True</td>
-<td id="T_10ade_row9_col7" class="data row9 col7">IE</td>
-<td id="T_10ade_row9_col8" class="data row9 col8">IRL</td>
+<th id="T_a1b91_level0_row9" class="row_heading level0 row9" data-quarto-table-cell-role="th">9</th>
+<td id="T_a1b91_row9_col0" class="data row9 col0">🔑中關</td>
+<td id="T_a1b91_row9_col1" class="data row9 col1">完全民主</td>
+<td id="T_a1b91_row9_col2" class="data row9 col2">🇮🇪</td>
+<td id="T_a1b91_row9_col3" class="data row9 col3">愛爾蘭</td>
+<td id="T_a1b91_row9_col4" class="data row9 col4">False</td>
+<td id="T_a1b91_row9_col5" class="data row9 col5">False</td>
+<td id="T_a1b91_row9_col6" class="data row9 col6">True</td>
+<td id="T_a1b91_row9_col7" class="data row9 col7">IE</td>
+<td id="T_a1b91_row9_col8" class="data row9 col8">IRL</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row10" class="row_heading level0 row10" data-quarto-table-cell-role="th">10</th>
-<td id="T_10ade_row10_col0" class="data row10 col0">🔑中關</td>
-<td id="T_10ade_row10_col1" class="data row10 col1">完全民主</td>
-<td id="T_10ade_row10_col2" class="data row10 col2">🇸🇪</td>
-<td id="T_10ade_row10_col3" class="data row10 col3">瑞典</td>
-<td id="T_10ade_row10_col4" class="data row10 col4">False</td>
-<td id="T_10ade_row10_col5" class="data row10 col5">False</td>
-<td id="T_10ade_row10_col6" class="data row10 col6">True</td>
-<td id="T_10ade_row10_col7" class="data row10 col7">SE</td>
-<td id="T_10ade_row10_col8" class="data row10 col8">SWE</td>
+<th id="T_a1b91_level0_row10" class="row_heading level0 row10" data-quarto-table-cell-role="th">10</th>
+<td id="T_a1b91_row10_col0" class="data row10 col0">🔑中關</td>
+<td id="T_a1b91_row10_col1" class="data row10 col1">完全民主</td>
+<td id="T_a1b91_row10_col2" class="data row10 col2">🇸🇪</td>
+<td id="T_a1b91_row10_col3" class="data row10 col3">瑞典</td>
+<td id="T_a1b91_row10_col4" class="data row10 col4">False</td>
+<td id="T_a1b91_row10_col5" class="data row10 col5">False</td>
+<td id="T_a1b91_row10_col6" class="data row10 col6">True</td>
+<td id="T_a1b91_row10_col7" class="data row10 col7">SE</td>
+<td id="T_a1b91_row10_col8" class="data row10 col8">SWE</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row11" class="row_heading level0 row11" data-quarto-table-cell-role="th">11</th>
-<td id="T_10ade_row11_col0" class="data row11 col0">🔑中關</td>
-<td id="T_10ade_row11_col1" class="data row11 col1">非選舉威權</td>
-<td id="T_10ade_row11_col2" class="data row11 col2">🇻🇳</td>
-<td id="T_10ade_row11_col3" class="data row11 col3">越南</td>
-<td id="T_10ade_row11_col4" class="data row11 col4">True</td>
-<td id="T_10ade_row11_col5" class="data row11 col5">False</td>
-<td id="T_10ade_row11_col6" class="data row11 col6">False</td>
-<td id="T_10ade_row11_col7" class="data row11 col7">VN</td>
-<td id="T_10ade_row11_col8" class="data row11 col8">VNM</td>
+<th id="T_a1b91_level0_row11" class="row_heading level0 row11" data-quarto-table-cell-role="th">11</th>
+<td id="T_a1b91_row11_col0" class="data row11 col0">🔑中關</td>
+<td id="T_a1b91_row11_col1" class="data row11 col1">非選舉威權</td>
+<td id="T_a1b91_row11_col2" class="data row11 col2">🇻🇳</td>
+<td id="T_a1b91_row11_col3" class="data row11 col3">越南</td>
+<td id="T_a1b91_row11_col4" class="data row11 col4">True</td>
+<td id="T_a1b91_row11_col5" class="data row11 col5">False</td>
+<td id="T_a1b91_row11_col6" class="data row11 col6">False</td>
+<td id="T_a1b91_row11_col7" class="data row11 col7">VN</td>
+<td id="T_a1b91_row11_col8" class="data row11 col8">VNM</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row12" class="row_heading level0 row12" data-quarto-table-cell-role="th">12</th>
-<td id="T_10ade_row12_col0" class="data row12 col0">🔑中關</td>
-<td id="T_10ade_row12_col1" class="data row12 col1">選舉式民主</td>
-<td id="T_10ade_row12_col2" class="data row12 col2">🇵🇭</td>
-<td id="T_10ade_row12_col3" class="data row12 col3">菲律賓</td>
-<td id="T_10ade_row12_col4" class="data row12 col4">True</td>
-<td id="T_10ade_row12_col5" class="data row12 col5">False</td>
-<td id="T_10ade_row12_col6" class="data row12 col6">False</td>
-<td id="T_10ade_row12_col7" class="data row12 col7">PH</td>
-<td id="T_10ade_row12_col8" class="data row12 col8">PHL</td>
+<th id="T_a1b91_level0_row12" class="row_heading level0 row12" data-quarto-table-cell-role="th">12</th>
+<td id="T_a1b91_row12_col0" class="data row12 col0">🔑中關</td>
+<td id="T_a1b91_row12_col1" class="data row12 col1">選舉式民主</td>
+<td id="T_a1b91_row12_col2" class="data row12 col2">🇵🇭</td>
+<td id="T_a1b91_row12_col3" class="data row12 col3">菲律賓</td>
+<td id="T_a1b91_row12_col4" class="data row12 col4">True</td>
+<td id="T_a1b91_row12_col5" class="data row12 col5">False</td>
+<td id="T_a1b91_row12_col6" class="data row12 col6">False</td>
+<td id="T_a1b91_row12_col7" class="data row12 col7">PH</td>
+<td id="T_a1b91_row12_col8" class="data row12 col8">PHL</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row13" class="row_heading level0 row13" data-quarto-table-cell-role="th">13</th>
-<td id="T_10ade_row13_col0" class="data row13 col0">🔑中關</td>
-<td id="T_10ade_row13_col1" class="data row13 col1">選舉式民主</td>
-<td id="T_10ade_row13_col2" class="data row13 col2">🇳🇬</td>
-<td id="T_10ade_row13_col3" class="data row13 col3">奈及利亞</td>
-<td id="T_10ade_row13_col4" class="data row13 col4">False</td>
-<td id="T_10ade_row13_col5" class="data row13 col5">False</td>
-<td id="T_10ade_row13_col6" class="data row13 col6">False</td>
-<td id="T_10ade_row13_col7" class="data row13 col7">NG</td>
-<td id="T_10ade_row13_col8" class="data row13 col8">NGA</td>
+<th id="T_a1b91_level0_row13" class="row_heading level0 row13" data-quarto-table-cell-role="th">13</th>
+<td id="T_a1b91_row13_col0" class="data row13 col0">🔑中關</td>
+<td id="T_a1b91_row13_col1" class="data row13 col1">選舉式民主</td>
+<td id="T_a1b91_row13_col2" class="data row13 col2">🇳🇬</td>
+<td id="T_a1b91_row13_col3" class="data row13 col3">奈及利亞</td>
+<td id="T_a1b91_row13_col4" class="data row13 col4">False</td>
+<td id="T_a1b91_row13_col5" class="data row13 col5">False</td>
+<td id="T_a1b91_row13_col6" class="data row13 col6">False</td>
+<td id="T_a1b91_row13_col7" class="data row13 col7">NG</td>
+<td id="T_a1b91_row13_col8" class="data row13 col8">NGA</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row14" class="row_heading level0 row14" data-quarto-table-cell-role="th">14</th>
-<td id="T_10ade_row14_col0" class="data row14 col0">🔑中關</td>
-<td id="T_10ade_row14_col1" class="data row14 col1">選舉式民主</td>
-<td id="T_10ade_row14_col2" class="data row14 col2">🇰🇪</td>
-<td id="T_10ade_row14_col3" class="data row14 col3">肯亞</td>
-<td id="T_10ade_row14_col4" class="data row14 col4">False</td>
-<td id="T_10ade_row14_col5" class="data row14 col5">False</td>
-<td id="T_10ade_row14_col6" class="data row14 col6">False</td>
-<td id="T_10ade_row14_col7" class="data row14 col7">KE</td>
-<td id="T_10ade_row14_col8" class="data row14 col8">KEN</td>
+<th id="T_a1b91_level0_row14" class="row_heading level0 row14" data-quarto-table-cell-role="th">14</th>
+<td id="T_a1b91_row14_col0" class="data row14 col0">🔑中關</td>
+<td id="T_a1b91_row14_col1" class="data row14 col1">選舉式民主</td>
+<td id="T_a1b91_row14_col2" class="data row14 col2">🇰🇪</td>
+<td id="T_a1b91_row14_col3" class="data row14 col3">肯亞</td>
+<td id="T_a1b91_row14_col4" class="data row14 col4">False</td>
+<td id="T_a1b91_row14_col5" class="data row14 col5">False</td>
+<td id="T_a1b91_row14_col6" class="data row14 col6">False</td>
+<td id="T_a1b91_row14_col7" class="data row14 col7">KE</td>
+<td id="T_a1b91_row14_col8" class="data row14 col8">KEN</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row15" class="row_heading level0 row15" data-quarto-table-cell-role="th">15</th>
-<td id="T_10ade_row15_col0" class="data row15 col0">🔑中關</td>
-<td id="T_10ade_row15_col1" class="data row15 col1">選舉式民主</td>
-<td id="T_10ade_row15_col2" class="data row15 col2">🇨🇴</td>
-<td id="T_10ade_row15_col3" class="data row15 col3">哥倫比亞</td>
-<td id="T_10ade_row15_col4" class="data row15 col4">False</td>
-<td id="T_10ade_row15_col5" class="data row15 col5">False</td>
-<td id="T_10ade_row15_col6" class="data row15 col6">True</td>
-<td id="T_10ade_row15_col7" class="data row15 col7">CO</td>
-<td id="T_10ade_row15_col8" class="data row15 col8">COL</td>
+<th id="T_a1b91_level0_row15" class="row_heading level0 row15" data-quarto-table-cell-role="th">15</th>
+<td id="T_a1b91_row15_col0" class="data row15 col0">🔑中關</td>
+<td id="T_a1b91_row15_col1" class="data row15 col1">選舉式民主</td>
+<td id="T_a1b91_row15_col2" class="data row15 col2">🇨🇴</td>
+<td id="T_a1b91_row15_col3" class="data row15 col3">哥倫比亞</td>
+<td id="T_a1b91_row15_col4" class="data row15 col4">False</td>
+<td id="T_a1b91_row15_col5" class="data row15 col5">False</td>
+<td id="T_a1b91_row15_col6" class="data row15 col6">True</td>
+<td id="T_a1b91_row15_col7" class="data row15 col7">CO</td>
+<td id="T_a1b91_row15_col8" class="data row15 col8">COL</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row16" class="row_heading level0 row16" data-quarto-table-cell-role="th">16</th>
-<td id="T_10ade_row16_col0" class="data row16 col0">🗺️中地</td>
-<td id="T_10ade_row16_col1" class="data row16 col1">選舉式民主</td>
-<td id="T_10ade_row16_col2" class="data row16 col2">🇦🇷</td>
-<td id="T_10ade_row16_col3" class="data row16 col3">阿根廷</td>
-<td id="T_10ade_row16_col4" class="data row16 col4">False</td>
-<td id="T_10ade_row16_col5" class="data row16 col5">True</td>
-<td id="T_10ade_row16_col6" class="data row16 col6">False</td>
-<td id="T_10ade_row16_col7" class="data row16 col7">AR</td>
-<td id="T_10ade_row16_col8" class="data row16 col8">ARG</td>
+<th id="T_a1b91_level0_row16" class="row_heading level0 row16" data-quarto-table-cell-role="th">16</th>
+<td id="T_a1b91_row16_col0" class="data row16 col0">🗺️中地</td>
+<td id="T_a1b91_row16_col1" class="data row16 col1">選舉式民主</td>
+<td id="T_a1b91_row16_col2" class="data row16 col2">🇦🇷</td>
+<td id="T_a1b91_row16_col3" class="data row16 col3">阿根廷</td>
+<td id="T_a1b91_row16_col4" class="data row16 col4">False</td>
+<td id="T_a1b91_row16_col5" class="data row16 col5">True</td>
+<td id="T_a1b91_row16_col6" class="data row16 col6">False</td>
+<td id="T_a1b91_row16_col7" class="data row16 col7">AR</td>
+<td id="T_a1b91_row16_col8" class="data row16 col8">ARG</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row17" class="row_heading level0 row17" data-quarto-table-cell-role="th">17</th>
-<td id="T_10ade_row17_col0" class="data row17 col0">🗺️中地</td>
-<td id="T_10ade_row17_col1" class="data row17 col1">完全民主</td>
-<td id="T_10ade_row17_col2" class="data row17 col2">🇦🇺</td>
-<td id="T_10ade_row17_col3" class="data row17 col3">澳洲</td>
-<td id="T_10ade_row17_col4" class="data row17 col4">True</td>
-<td id="T_10ade_row17_col5" class="data row17 col5">True</td>
-<td id="T_10ade_row17_col6" class="data row17 col6">True</td>
-<td id="T_10ade_row17_col7" class="data row17 col7">AU</td>
-<td id="T_10ade_row17_col8" class="data row17 col8">AUS</td>
+<th id="T_a1b91_level0_row17" class="row_heading level0 row17" data-quarto-table-cell-role="th">17</th>
+<td id="T_a1b91_row17_col0" class="data row17 col0">🗺️中地</td>
+<td id="T_a1b91_row17_col1" class="data row17 col1">完全民主</td>
+<td id="T_a1b91_row17_col2" class="data row17 col2">🇦🇺</td>
+<td id="T_a1b91_row17_col3" class="data row17 col3">澳洲</td>
+<td id="T_a1b91_row17_col4" class="data row17 col4">True</td>
+<td id="T_a1b91_row17_col5" class="data row17 col5">True</td>
+<td id="T_a1b91_row17_col6" class="data row17 col6">True</td>
+<td id="T_a1b91_row17_col7" class="data row17 col7">AU</td>
+<td id="T_a1b91_row17_col8" class="data row17 col8">AUS</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row18" class="row_heading level0 row18" data-quarto-table-cell-role="th">18</th>
-<td id="T_10ade_row18_col0" class="data row18 col0">🗺️中地</td>
-<td id="T_10ade_row18_col1" class="data row18 col1">選舉式民主</td>
-<td id="T_10ade_row18_col2" class="data row18 col2">🇧🇷</td>
-<td id="T_10ade_row18_col3" class="data row18 col3">巴西</td>
-<td id="T_10ade_row18_col4" class="data row18 col4">False</td>
-<td id="T_10ade_row18_col5" class="data row18 col5">True</td>
-<td id="T_10ade_row18_col6" class="data row18 col6">False</td>
-<td id="T_10ade_row18_col7" class="data row18 col7">BR</td>
-<td id="T_10ade_row18_col8" class="data row18 col8">BRA</td>
+<th id="T_a1b91_level0_row18" class="row_heading level0 row18" data-quarto-table-cell-role="th">18</th>
+<td id="T_a1b91_row18_col0" class="data row18 col0">🗺️中地</td>
+<td id="T_a1b91_row18_col1" class="data row18 col1">選舉式民主</td>
+<td id="T_a1b91_row18_col2" class="data row18 col2">🇧🇷</td>
+<td id="T_a1b91_row18_col3" class="data row18 col3">巴西</td>
+<td id="T_a1b91_row18_col4" class="data row18 col4">False</td>
+<td id="T_a1b91_row18_col5" class="data row18 col5">True</td>
+<td id="T_a1b91_row18_col6" class="data row18 col6">False</td>
+<td id="T_a1b91_row18_col7" class="data row18 col7">BR</td>
+<td id="T_a1b91_row18_col8" class="data row18 col8">BRA</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row19" class="row_heading level0 row19" data-quarto-table-cell-role="th">19</th>
-<td id="T_10ade_row19_col0" class="data row19 col0">🗺️中地</td>
-<td id="T_10ade_row19_col1" class="data row19 col1">完全民主</td>
-<td id="T_10ade_row19_col2" class="data row19 col2">🇨🇦</td>
-<td id="T_10ade_row19_col3" class="data row19 col3">加拿大</td>
-<td id="T_10ade_row19_col4" class="data row19 col4">True</td>
-<td id="T_10ade_row19_col5" class="data row19 col5">True</td>
-<td id="T_10ade_row19_col6" class="data row19 col6">True</td>
-<td id="T_10ade_row19_col7" class="data row19 col7">CA</td>
-<td id="T_10ade_row19_col8" class="data row19 col8">CAN</td>
+<th id="T_a1b91_level0_row19" class="row_heading level0 row19" data-quarto-table-cell-role="th">19</th>
+<td id="T_a1b91_row19_col0" class="data row19 col0">🗺️中地</td>
+<td id="T_a1b91_row19_col1" class="data row19 col1">完全民主</td>
+<td id="T_a1b91_row19_col2" class="data row19 col2">🇨🇦</td>
+<td id="T_a1b91_row19_col3" class="data row19 col3">加拿大</td>
+<td id="T_a1b91_row19_col4" class="data row19 col4">True</td>
+<td id="T_a1b91_row19_col5" class="data row19 col5">True</td>
+<td id="T_a1b91_row19_col6" class="data row19 col6">True</td>
+<td id="T_a1b91_row19_col7" class="data row19 col7">CA</td>
+<td id="T_a1b91_row19_col8" class="data row19 col8">CAN</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row20" class="row_heading level0 row20" data-quarto-table-cell-role="th">20</th>
-<td id="T_10ade_row20_col0" class="data row20 col0">🗺️中地</td>
-<td id="T_10ade_row20_col1" class="data row20 col1">選舉式民主</td>
-<td id="T_10ade_row20_col2" class="data row20 col2">🇮🇳</td>
-<td id="T_10ade_row20_col3" class="data row20 col3">印度</td>
-<td id="T_10ade_row20_col4" class="data row20 col4">False</td>
-<td id="T_10ade_row20_col5" class="data row20 col5">True</td>
-<td id="T_10ade_row20_col6" class="data row20 col6">False</td>
-<td id="T_10ade_row20_col7" class="data row20 col7">IN</td>
-<td id="T_10ade_row20_col8" class="data row20 col8">IND</td>
+<th id="T_a1b91_level0_row20" class="row_heading level0 row20" data-quarto-table-cell-role="th">20</th>
+<td id="T_a1b91_row20_col0" class="data row20 col0">🗺️中地</td>
+<td id="T_a1b91_row20_col1" class="data row20 col1">選舉式民主</td>
+<td id="T_a1b91_row20_col2" class="data row20 col2">🇮🇳</td>
+<td id="T_a1b91_row20_col3" class="data row20 col3">印度</td>
+<td id="T_a1b91_row20_col4" class="data row20 col4">False</td>
+<td id="T_a1b91_row20_col5" class="data row20 col5">True</td>
+<td id="T_a1b91_row20_col6" class="data row20 col6">False</td>
+<td id="T_a1b91_row20_col7" class="data row20 col7">IN</td>
+<td id="T_a1b91_row20_col8" class="data row20 col8">IND</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row21" class="row_heading level0 row21" data-quarto-table-cell-role="th">21</th>
-<td id="T_10ade_row21_col0" class="data row21 col0">🗺️中地</td>
-<td id="T_10ade_row21_col1" class="data row21 col1">選舉式民主</td>
-<td id="T_10ade_row21_col2" class="data row21 col2">🇮🇩</td>
-<td id="T_10ade_row21_col3" class="data row21 col3">印尼</td>
-<td id="T_10ade_row21_col4" class="data row21 col4">True</td>
-<td id="T_10ade_row21_col5" class="data row21 col5">True</td>
-<td id="T_10ade_row21_col6" class="data row21 col6">False</td>
-<td id="T_10ade_row21_col7" class="data row21 col7">ID</td>
-<td id="T_10ade_row21_col8" class="data row21 col8">IDN</td>
+<th id="T_a1b91_level0_row21" class="row_heading level0 row21" data-quarto-table-cell-role="th">21</th>
+<td id="T_a1b91_row21_col0" class="data row21 col0">🗺️中地</td>
+<td id="T_a1b91_row21_col1" class="data row21 col1">選舉式民主</td>
+<td id="T_a1b91_row21_col2" class="data row21 col2">🇮🇩</td>
+<td id="T_a1b91_row21_col3" class="data row21 col3">印尼</td>
+<td id="T_a1b91_row21_col4" class="data row21 col4">True</td>
+<td id="T_a1b91_row21_col5" class="data row21 col5">True</td>
+<td id="T_a1b91_row21_col6" class="data row21 col6">False</td>
+<td id="T_a1b91_row21_col7" class="data row21 col7">ID</td>
+<td id="T_a1b91_row21_col8" class="data row21 col8">IDN</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row22" class="row_heading level0 row22" data-quarto-table-cell-role="th">22</th>
-<td id="T_10ade_row22_col0" class="data row22 col0">🗺️中地</td>
-<td id="T_10ade_row22_col1" class="data row22 col1">完全民主</td>
-<td id="T_10ade_row22_col2" class="data row22 col2">🇮🇹</td>
-<td id="T_10ade_row22_col3" class="data row22 col3">義大利</td>
-<td id="T_10ade_row22_col4" class="data row22 col4">False</td>
-<td id="T_10ade_row22_col5" class="data row22 col5">True</td>
-<td id="T_10ade_row22_col6" class="data row22 col6">True</td>
-<td id="T_10ade_row22_col7" class="data row22 col7">IT</td>
-<td id="T_10ade_row22_col8" class="data row22 col8">ITA</td>
+<th id="T_a1b91_level0_row22" class="row_heading level0 row22" data-quarto-table-cell-role="th">22</th>
+<td id="T_a1b91_row22_col0" class="data row22 col0">🗺️中地</td>
+<td id="T_a1b91_row22_col1" class="data row22 col1">完全民主</td>
+<td id="T_a1b91_row22_col2" class="data row22 col2">🇮🇹</td>
+<td id="T_a1b91_row22_col3" class="data row22 col3">義大利</td>
+<td id="T_a1b91_row22_col4" class="data row22 col4">False</td>
+<td id="T_a1b91_row22_col5" class="data row22 col5">True</td>
+<td id="T_a1b91_row22_col6" class="data row22 col6">True</td>
+<td id="T_a1b91_row22_col7" class="data row22 col7">IT</td>
+<td id="T_a1b91_row22_col8" class="data row22 col8">ITA</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row23" class="row_heading level0 row23" data-quarto-table-cell-role="th">23</th>
-<td id="T_10ade_row23_col0" class="data row23 col0">🗺️中地</td>
-<td id="T_10ade_row23_col1" class="data row23 col1">完全民主</td>
-<td id="T_10ade_row23_col2" class="data row23 col2">🇰🇷</td>
-<td id="T_10ade_row23_col3" class="data row23 col3">南韓</td>
-<td id="T_10ade_row23_col4" class="data row23 col4">True</td>
-<td id="T_10ade_row23_col5" class="data row23 col5">True</td>
-<td id="T_10ade_row23_col6" class="data row23 col6">True</td>
-<td id="T_10ade_row23_col7" class="data row23 col7">KR</td>
-<td id="T_10ade_row23_col8" class="data row23 col8">KOR</td>
+<th id="T_a1b91_level0_row23" class="row_heading level0 row23" data-quarto-table-cell-role="th">23</th>
+<td id="T_a1b91_row23_col0" class="data row23 col0">🗺️中地</td>
+<td id="T_a1b91_row23_col1" class="data row23 col1">完全民主</td>
+<td id="T_a1b91_row23_col2" class="data row23 col2">🇰🇷</td>
+<td id="T_a1b91_row23_col3" class="data row23 col3">南韓</td>
+<td id="T_a1b91_row23_col4" class="data row23 col4">True</td>
+<td id="T_a1b91_row23_col5" class="data row23 col5">True</td>
+<td id="T_a1b91_row23_col6" class="data row23 col6">True</td>
+<td id="T_a1b91_row23_col7" class="data row23 col7">KR</td>
+<td id="T_a1b91_row23_col8" class="data row23 col8">KOR</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row24" class="row_heading level0 row24" data-quarto-table-cell-role="th">24</th>
-<td id="T_10ade_row24_col0" class="data row24 col0">🗺️中地</td>
-<td id="T_10ade_row24_col1" class="data row24 col1">選舉式民主</td>
-<td id="T_10ade_row24_col2" class="data row24 col2">🇲🇽</td>
-<td id="T_10ade_row24_col3" class="data row24 col3">墨西哥</td>
-<td id="T_10ade_row24_col4" class="data row24 col4">True</td>
-<td id="T_10ade_row24_col5" class="data row24 col5">True</td>
-<td id="T_10ade_row24_col6" class="data row24 col6">True</td>
-<td id="T_10ade_row24_col7" class="data row24 col7">MX</td>
-<td id="T_10ade_row24_col8" class="data row24 col8">MEX</td>
+<th id="T_a1b91_level0_row24" class="row_heading level0 row24" data-quarto-table-cell-role="th">24</th>
+<td id="T_a1b91_row24_col0" class="data row24 col0">🗺️中地</td>
+<td id="T_a1b91_row24_col1" class="data row24 col1">選舉式民主</td>
+<td id="T_a1b91_row24_col2" class="data row24 col2">🇲🇽</td>
+<td id="T_a1b91_row24_col3" class="data row24 col3">墨西哥</td>
+<td id="T_a1b91_row24_col4" class="data row24 col4">True</td>
+<td id="T_a1b91_row24_col5" class="data row24 col5">True</td>
+<td id="T_a1b91_row24_col6" class="data row24 col6">True</td>
+<td id="T_a1b91_row24_col7" class="data row24 col7">MX</td>
+<td id="T_a1b91_row24_col8" class="data row24 col8">MEX</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row25" class="row_heading level0 row25" data-quarto-table-cell-role="th">25</th>
-<td id="T_10ade_row25_col0" class="data row25 col0">🗺️中地</td>
-<td id="T_10ade_row25_col1" class="data row25 col1">選舉式民主</td>
-<td id="T_10ade_row25_col2" class="data row25 col2">🇵🇱</td>
-<td id="T_10ade_row25_col3" class="data row25 col3">波蘭</td>
-<td id="T_10ade_row25_col4" class="data row25 col4">False</td>
-<td id="T_10ade_row25_col5" class="data row25 col5">False</td>
-<td id="T_10ade_row25_col6" class="data row25 col6">True</td>
-<td id="T_10ade_row25_col7" class="data row25 col7">PL</td>
-<td id="T_10ade_row25_col8" class="data row25 col8">POL</td>
+<th id="T_a1b91_level0_row25" class="row_heading level0 row25" data-quarto-table-cell-role="th">25</th>
+<td id="T_a1b91_row25_col0" class="data row25 col0">🗺️中地</td>
+<td id="T_a1b91_row25_col1" class="data row25 col1">選舉式民主</td>
+<td id="T_a1b91_row25_col2" class="data row25 col2">🇵🇱</td>
+<td id="T_a1b91_row25_col3" class="data row25 col3">波蘭</td>
+<td id="T_a1b91_row25_col4" class="data row25 col4">False</td>
+<td id="T_a1b91_row25_col5" class="data row25 col5">False</td>
+<td id="T_a1b91_row25_col6" class="data row25 col6">True</td>
+<td id="T_a1b91_row25_col7" class="data row25 col7">PL</td>
+<td id="T_a1b91_row25_col8" class="data row25 col8">POL</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row26" class="row_heading level0 row26" data-quarto-table-cell-role="th">26</th>
-<td id="T_10ade_row26_col0" class="data row26 col0">🗺️中地</td>
-<td id="T_10ade_row26_col1" class="data row26 col1">非選舉威權</td>
-<td id="T_10ade_row26_col2" class="data row26 col2">🇸🇦</td>
-<td id="T_10ade_row26_col3" class="data row26 col3">沙烏地阿拉伯</td>
-<td id="T_10ade_row26_col4" class="data row26 col4">False</td>
-<td id="T_10ade_row26_col5" class="data row26 col5">True</td>
-<td id="T_10ade_row26_col6" class="data row26 col6">False</td>
-<td id="T_10ade_row26_col7" class="data row26 col7">SA</td>
-<td id="T_10ade_row26_col8" class="data row26 col8">SAU</td>
+<th id="T_a1b91_level0_row26" class="row_heading level0 row26" data-quarto-table-cell-role="th">26</th>
+<td id="T_a1b91_row26_col0" class="data row26 col0">🗺️中地</td>
+<td id="T_a1b91_row26_col1" class="data row26 col1">非選舉威權</td>
+<td id="T_a1b91_row26_col2" class="data row26 col2">🇸🇦</td>
+<td id="T_a1b91_row26_col3" class="data row26 col3">沙烏地阿拉伯</td>
+<td id="T_a1b91_row26_col4" class="data row26 col4">False</td>
+<td id="T_a1b91_row26_col5" class="data row26 col5">True</td>
+<td id="T_a1b91_row26_col6" class="data row26 col6">False</td>
+<td id="T_a1b91_row26_col7" class="data row26 col7">SA</td>
+<td id="T_a1b91_row26_col8" class="data row26 col8">SAU</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row27" class="row_heading level0 row27" data-quarto-table-cell-role="th">27</th>
-<td id="T_10ade_row27_col0" class="data row27 col0">🗺️中地</td>
-<td id="T_10ade_row27_col1" class="data row27 col1">選舉式民主</td>
-<td id="T_10ade_row27_col2" class="data row27 col2">🇿🇦</td>
-<td id="T_10ade_row27_col3" class="data row27 col3">南非</td>
-<td id="T_10ade_row27_col4" class="data row27 col4">False</td>
-<td id="T_10ade_row27_col5" class="data row27 col5">True</td>
-<td id="T_10ade_row27_col6" class="data row27 col6">False</td>
-<td id="T_10ade_row27_col7" class="data row27 col7">ZA</td>
-<td id="T_10ade_row27_col8" class="data row27 col8">ZAF</td>
+<th id="T_a1b91_level0_row27" class="row_heading level0 row27" data-quarto-table-cell-role="th">27</th>
+<td id="T_a1b91_row27_col0" class="data row27 col0">🗺️中地</td>
+<td id="T_a1b91_row27_col1" class="data row27 col1">選舉式民主</td>
+<td id="T_a1b91_row27_col2" class="data row27 col2">🇿🇦</td>
+<td id="T_a1b91_row27_col3" class="data row27 col3">南非</td>
+<td id="T_a1b91_row27_col4" class="data row27 col4">False</td>
+<td id="T_a1b91_row27_col5" class="data row27 col5">True</td>
+<td id="T_a1b91_row27_col6" class="data row27 col6">False</td>
+<td id="T_a1b91_row27_col7" class="data row27 col7">ZA</td>
+<td id="T_a1b91_row27_col8" class="data row27 col8">ZAF</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row28" class="row_heading level0 row28" data-quarto-table-cell-role="th">28</th>
-<td id="T_10ade_row28_col0" class="data row28 col0">🗺️中地</td>
-<td id="T_10ade_row28_col1" class="data row28 col1">多黨威權</td>
-<td id="T_10ade_row28_col2" class="data row28 col2">🇹🇷</td>
-<td id="T_10ade_row28_col3" class="data row28 col3">土耳其</td>
-<td id="T_10ade_row28_col4" class="data row28 col4">False</td>
-<td id="T_10ade_row28_col5" class="data row28 col5">True</td>
-<td id="T_10ade_row28_col6" class="data row28 col6">True</td>
-<td id="T_10ade_row28_col7" class="data row28 col7">TR</td>
-<td id="T_10ade_row28_col8" class="data row28 col8">TUR</td>
+<th id="T_a1b91_level0_row28" class="row_heading level0 row28" data-quarto-table-cell-role="th">28</th>
+<td id="T_a1b91_row28_col0" class="data row28 col0">🗺️中地</td>
+<td id="T_a1b91_row28_col1" class="data row28 col1">多黨威權</td>
+<td id="T_a1b91_row28_col2" class="data row28 col2">🇹🇷</td>
+<td id="T_a1b91_row28_col3" class="data row28 col3">土耳其</td>
+<td id="T_a1b91_row28_col4" class="data row28 col4">False</td>
+<td id="T_a1b91_row28_col5" class="data row28 col5">True</td>
+<td id="T_a1b91_row28_col6" class="data row28 col6">True</td>
+<td id="T_a1b91_row28_col7" class="data row28 col7">TR</td>
+<td id="T_a1b91_row28_col8" class="data row28 col8">TUR</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row29" class="row_heading level0 row29" data-quarto-table-cell-role="th">29</th>
-<td id="T_10ade_row29_col0" class="data row29 col0">⏫中上</td>
-<td id="T_10ade_row29_col1" class="data row29 col1">完全民主</td>
-<td id="T_10ade_row29_col2" class="data row29 col2">🇬🇧</td>
-<td id="T_10ade_row29_col3" class="data row29 col3">英國</td>
-<td id="T_10ade_row29_col4" class="data row29 col4">False</td>
-<td id="T_10ade_row29_col5" class="data row29 col5">True</td>
-<td id="T_10ade_row29_col6" class="data row29 col6">True</td>
-<td id="T_10ade_row29_col7" class="data row29 col7">GB</td>
-<td id="T_10ade_row29_col8" class="data row29 col8">GBR</td>
+<th id="T_a1b91_level0_row29" class="row_heading level0 row29" data-quarto-table-cell-role="th">29</th>
+<td id="T_a1b91_row29_col0" class="data row29 col0">⏫中上</td>
+<td id="T_a1b91_row29_col1" class="data row29 col1">完全民主</td>
+<td id="T_a1b91_row29_col2" class="data row29 col2">🇬🇧</td>
+<td id="T_a1b91_row29_col3" class="data row29 col3">英國</td>
+<td id="T_a1b91_row29_col4" class="data row29 col4">False</td>
+<td id="T_a1b91_row29_col5" class="data row29 col5">True</td>
+<td id="T_a1b91_row29_col6" class="data row29 col6">True</td>
+<td id="T_a1b91_row29_col7" class="data row29 col7">GB</td>
+<td id="T_a1b91_row29_col8" class="data row29 col8">GBR</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row30" class="row_heading level0 row30" data-quarto-table-cell-role="th">30</th>
-<td id="T_10ade_row30_col0" class="data row30 col0">⏫中上</td>
-<td id="T_10ade_row30_col1" class="data row30 col1">完全民主</td>
-<td id="T_10ade_row30_col2" class="data row30 col2">🇫🇷</td>
-<td id="T_10ade_row30_col3" class="data row30 col3">法國</td>
-<td id="T_10ade_row30_col4" class="data row30 col4">False</td>
-<td id="T_10ade_row30_col5" class="data row30 col5">True</td>
-<td id="T_10ade_row30_col6" class="data row30 col6">True</td>
-<td id="T_10ade_row30_col7" class="data row30 col7">FR</td>
-<td id="T_10ade_row30_col8" class="data row30 col8">FRA</td>
+<th id="T_a1b91_level0_row30" class="row_heading level0 row30" data-quarto-table-cell-role="th">30</th>
+<td id="T_a1b91_row30_col0" class="data row30 col0">⏫中上</td>
+<td id="T_a1b91_row30_col1" class="data row30 col1">完全民主</td>
+<td id="T_a1b91_row30_col2" class="data row30 col2">🇫🇷</td>
+<td id="T_a1b91_row30_col3" class="data row30 col3">法國</td>
+<td id="T_a1b91_row30_col4" class="data row30 col4">False</td>
+<td id="T_a1b91_row30_col5" class="data row30 col5">True</td>
+<td id="T_a1b91_row30_col6" class="data row30 col6">True</td>
+<td id="T_a1b91_row30_col7" class="data row30 col7">FR</td>
+<td id="T_a1b91_row30_col8" class="data row30 col8">FRA</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row31" class="row_heading level0 row31" data-quarto-table-cell-role="th">31</th>
-<td id="T_10ade_row31_col0" class="data row31 col0">⏫中上</td>
-<td id="T_10ade_row31_col1" class="data row31 col1">非選舉威權</td>
-<td id="T_10ade_row31_col2" class="data row31 col2">🇷🇺</td>
-<td id="T_10ade_row31_col3" class="data row31 col3">俄羅斯</td>
-<td id="T_10ade_row31_col4" class="data row31 col4">False</td>
-<td id="T_10ade_row31_col5" class="data row31 col5">True</td>
-<td id="T_10ade_row31_col6" class="data row31 col6">False</td>
-<td id="T_10ade_row31_col7" class="data row31 col7">RU</td>
-<td id="T_10ade_row31_col8" class="data row31 col8">RUS</td>
+<th id="T_a1b91_level0_row31" class="row_heading level0 row31" data-quarto-table-cell-role="th">31</th>
+<td id="T_a1b91_row31_col0" class="data row31 col0">⏫中上</td>
+<td id="T_a1b91_row31_col1" class="data row31 col1">非選舉威權</td>
+<td id="T_a1b91_row31_col2" class="data row31 col2">🇷🇺</td>
+<td id="T_a1b91_row31_col3" class="data row31 col3">俄羅斯</td>
+<td id="T_a1b91_row31_col4" class="data row31 col4">False</td>
+<td id="T_a1b91_row31_col5" class="data row31 col5">True</td>
+<td id="T_a1b91_row31_col6" class="data row31 col6">False</td>
+<td id="T_a1b91_row31_col7" class="data row31 col7">RU</td>
+<td id="T_a1b91_row31_col8" class="data row31 col8">RUS</td>
 </tr>
 <tr class="odd">
-<th id="T_10ade_level0_row32" class="row_heading level0 row32" data-quarto-table-cell-role="th">32</th>
-<td id="T_10ade_row32_col0" class="data row32 col0">⏫中上</td>
-<td id="T_10ade_row32_col1" class="data row32 col1">完全民主</td>
-<td id="T_10ade_row32_col2" class="data row32 col2">🇩🇪</td>
-<td id="T_10ade_row32_col3" class="data row32 col3">德國</td>
-<td id="T_10ade_row32_col4" class="data row32 col4">False</td>
-<td id="T_10ade_row32_col5" class="data row32 col5">True</td>
-<td id="T_10ade_row32_col6" class="data row32 col6">True</td>
-<td id="T_10ade_row32_col7" class="data row32 col7">DE</td>
-<td id="T_10ade_row32_col8" class="data row32 col8">DEU</td>
+<th id="T_a1b91_level0_row32" class="row_heading level0 row32" data-quarto-table-cell-role="th">32</th>
+<td id="T_a1b91_row32_col0" class="data row32 col0">⏫中上</td>
+<td id="T_a1b91_row32_col1" class="data row32 col1">完全民主</td>
+<td id="T_a1b91_row32_col2" class="data row32 col2">🇩🇪</td>
+<td id="T_a1b91_row32_col3" class="data row32 col3">德國</td>
+<td id="T_a1b91_row32_col4" class="data row32 col4">False</td>
+<td id="T_a1b91_row32_col5" class="data row32 col5">True</td>
+<td id="T_a1b91_row32_col6" class="data row32 col6">True</td>
+<td id="T_a1b91_row32_col7" class="data row32 col7">DE</td>
+<td id="T_a1b91_row32_col8" class="data row32 col8">DEU</td>
 </tr>
 <tr class="even">
-<th id="T_10ade_level0_row33" class="row_heading level0 row33" data-quarto-table-cell-role="th">33</th>
-<td id="T_10ade_row33_col0" class="data row33 col0">⏫中上</td>
-<td id="T_10ade_row33_col1" class="data row33 col1">完全民主</td>
-<td id="T_10ade_row33_col2" class="data row33 col2">🇯🇵</td>
-<td id="T_10ade_row33_col3" class="data row33 col3">日本</td>
-<td id="T_10ade_row33_col4" class="data row33 col4">True</td>
-<td id="T_10ade_row33_col5" class="data row33 col5">True</td>
-<td id="T_10ade_row33_col6" class="data row33 col6">True</td>
-<td id="T_10ade_row33_col7" class="data row33 col7">JP</td>
-<td id="T_10ade_row33_col8" class="data row33 col8">JPN</td>
+<th id="T_a1b91_level0_row33" class="row_heading level0 row33" data-quarto-table-cell-role="th">33</th>
+<td id="T_a1b91_row33_col0" class="data row33 col0">⏫中上</td>
+<td id="T_a1b91_row33_col1" class="data row33 col1">完全民主</td>
+<td id="T_a1b91_row33_col2" class="data row33 col2">🇯🇵</td>
+<td id="T_a1b91_row33_col3" class="data row33 col3">日本</td>
+<td id="T_a1b91_row33_col4" class="data row33 col4">True</td>
+<td id="T_a1b91_row33_col5" class="data row33 col5">True</td>
+<td id="T_a1b91_row33_col6" class="data row33 col6">True</td>
+<td id="T_a1b91_row33_col7" class="data row33 col7">JP</td>
+<td id="T_a1b91_row33_col8" class="data row33 col8">JPN</td>
 </tr>
 </tbody>
 </table>
@@ -1688,400 +1696,400 @@ window.addEventListener('DOMContentLoaded', () => {
 <style type="text/css">
 </style>
 
-<div id="T_1e8fc" class="dataframe table table-striped table-hover do-not-create-environment quarto-float quarto-figure quarto-figure-center anchored" data-quarto-postprocess="true">
+<div id="T_6f354" class="dataframe table table-striped table-hover quarto-float quarto-figure quarto-figure-center anchored" data-quarto-postprocess="true">
 <figure class="quarto-float quarto-subfloat-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-tbl" id="T_1e8fc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-tbl" id="T_6f354-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (b) 全球中等強權表〜🗳政治體制與地域涵括表
 </figcaption>
-<div aria-describedby="T_1e8fc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table id="T_1e8fc" class="dataframe table table-striped table-hover do-not-create-environment caption-top table-sm small">
+<div aria-describedby="T_6f354-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table id="T_6f354" class="dataframe table table-striped table-hover caption-top table-sm small">
 <thead>
 <tr class="header">
 <th class="blank level0" data-quarto-table-cell-role="th">&nbsp;</th>
-<th id="T_1e8fc_level0_col0" class="col_heading level0 col0" data-quarto-table-cell-role="th">權力區</th>
-<th id="T_1e8fc_level0_col1" class="col_heading level0 col1" data-quarto-table-cell-role="th">🗳政治體制</th>
-<th id="T_1e8fc_level0_col2" class="col_heading level0 col2" data-quarto-table-cell-role="th">旗</th>
-<th id="T_1e8fc_level0_col3" class="col_heading level0 col3" data-quarto-table-cell-role="th">中文名</th>
-<th id="T_1e8fc_level0_col4" class="col_heading level0 col4" data-quarto-table-cell-role="th">◉地域</th>
-<th id="T_1e8fc_level0_col5" class="col_heading level0 col5" data-quarto-table-cell-role="th">⦿涵括表</th>
-<th id="T_1e8fc_level0_col6" class="col_heading level0 col6" data-quarto-table-cell-role="th">ISO2</th>
-<th id="T_1e8fc_level0_col7" class="col_heading level0 col7" data-quarto-table-cell-role="th">ISO3</th>
+<th id="T_6f354_level0_col0" class="col_heading level0 col0" data-quarto-table-cell-role="th">權力區</th>
+<th id="T_6f354_level0_col1" class="col_heading level0 col1" data-quarto-table-cell-role="th">🗳政治體制</th>
+<th id="T_6f354_level0_col2" class="col_heading level0 col2" data-quarto-table-cell-role="th">旗</th>
+<th id="T_6f354_level0_col3" class="col_heading level0 col3" data-quarto-table-cell-role="th">中文名</th>
+<th id="T_6f354_level0_col4" class="col_heading level0 col4" data-quarto-table-cell-role="th">◉地域</th>
+<th id="T_6f354_level0_col5" class="col_heading level0 col5" data-quarto-table-cell-role="th">⦿涵括表</th>
+<th id="T_6f354_level0_col6" class="col_heading level0 col6" data-quarto-table-cell-role="th">ISO2</th>
+<th id="T_6f354_level0_col7" class="col_heading level0 col7" data-quarto-table-cell-role="th">ISO3</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<th id="T_1e8fc_level0_row0" class="row_heading level0 row0" data-quarto-table-cell-role="th">0</th>
-<td id="T_1e8fc_row0_col0" class="data row0 col0">🔑中關</td>
-<td id="T_1e8fc_row0_col1" class="data row0 col1">完全民主</td>
-<td id="T_1e8fc_row0_col2" class="data row0 col2">🇹🇼</td>
-<td id="T_1e8fc_row0_col3" class="data row0 col3">臺灣</td>
-<td id="T_1e8fc_row0_col4" class="data row0 col4">亞洲</td>
-<td id="T_1e8fc_row0_col5" class="data row0 col5">東亞</td>
-<td id="T_1e8fc_row0_col6" class="data row0 col6">TW</td>
-<td id="T_1e8fc_row0_col7" class="data row0 col7">TWN</td>
+<th id="T_6f354_level0_row0" class="row_heading level0 row0" data-quarto-table-cell-role="th">0</th>
+<td id="T_6f354_row0_col0" class="data row0 col0">🔑中關</td>
+<td id="T_6f354_row0_col1" class="data row0 col1">完全民主</td>
+<td id="T_6f354_row0_col2" class="data row0 col2">🇹🇼</td>
+<td id="T_6f354_row0_col3" class="data row0 col3">臺灣</td>
+<td id="T_6f354_row0_col4" class="data row0 col4">亞洲</td>
+<td id="T_6f354_row0_col5" class="data row0 col5">東亞</td>
+<td id="T_6f354_row0_col6" class="data row0 col6">TW</td>
+<td id="T_6f354_row0_col7" class="data row0 col7">TWN</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row1" class="row_heading level0 row1" data-quarto-table-cell-role="th">1</th>
-<td id="T_1e8fc_row1_col0" class="data row1 col0">🔑中關</td>
-<td id="T_1e8fc_row1_col1" class="data row1 col1">選舉式民主</td>
-<td id="T_1e8fc_row1_col2" class="data row1 col2">🇸🇬</td>
-<td id="T_1e8fc_row1_col3" class="data row1 col3">新加坡</td>
-<td id="T_1e8fc_row1_col4" class="data row1 col4">亞洲</td>
-<td id="T_1e8fc_row1_col5" class="data row1 col5">東南亞</td>
-<td id="T_1e8fc_row1_col6" class="data row1 col6">SG</td>
-<td id="T_1e8fc_row1_col7" class="data row1 col7">SGP</td>
+<th id="T_6f354_level0_row1" class="row_heading level0 row1" data-quarto-table-cell-role="th">1</th>
+<td id="T_6f354_row1_col0" class="data row1 col0">🔑中關</td>
+<td id="T_6f354_row1_col1" class="data row1 col1">選舉式民主</td>
+<td id="T_6f354_row1_col2" class="data row1 col2">🇸🇬</td>
+<td id="T_6f354_row1_col3" class="data row1 col3">新加坡</td>
+<td id="T_6f354_row1_col4" class="data row1 col4">亞洲</td>
+<td id="T_6f354_row1_col5" class="data row1 col5">東南亞</td>
+<td id="T_6f354_row1_col6" class="data row1 col6">SG</td>
+<td id="T_6f354_row1_col7" class="data row1 col7">SGP</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row2" class="row_heading level0 row2" data-quarto-table-cell-role="th">2</th>
-<td id="T_1e8fc_row2_col0" class="data row2 col0">🔑中關</td>
-<td id="T_1e8fc_row2_col1" class="data row2 col1">完全民主</td>
-<td id="T_1e8fc_row2_col2" class="data row2 col2">🇳🇱</td>
-<td id="T_1e8fc_row2_col3" class="data row2 col3">荷蘭</td>
-<td id="T_1e8fc_row2_col4" class="data row2 col4">歐洲</td>
-<td id="T_1e8fc_row2_col5" class="data row2 col5">西歐</td>
-<td id="T_1e8fc_row2_col6" class="data row2 col6">NL</td>
-<td id="T_1e8fc_row2_col7" class="data row2 col7">NLD</td>
+<th id="T_6f354_level0_row2" class="row_heading level0 row2" data-quarto-table-cell-role="th">2</th>
+<td id="T_6f354_row2_col0" class="data row2 col0">🔑中關</td>
+<td id="T_6f354_row2_col1" class="data row2 col1">完全民主</td>
+<td id="T_6f354_row2_col2" class="data row2 col2">🇳🇱</td>
+<td id="T_6f354_row2_col3" class="data row2 col3">荷蘭</td>
+<td id="T_6f354_row2_col4" class="data row2 col4">歐洲</td>
+<td id="T_6f354_row2_col5" class="data row2 col5">西歐</td>
+<td id="T_6f354_row2_col6" class="data row2 col6">NL</td>
+<td id="T_6f354_row2_col7" class="data row2 col7">NLD</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row3" class="row_heading level0 row3" data-quarto-table-cell-role="th">3</th>
-<td id="T_1e8fc_row3_col0" class="data row3 col0">🔑中關</td>
-<td id="T_1e8fc_row3_col1" class="data row3 col1">完全民主</td>
-<td id="T_1e8fc_row3_col2" class="data row3 col2">🇫🇮</td>
-<td id="T_1e8fc_row3_col3" class="data row3 col3">芬蘭</td>
-<td id="T_1e8fc_row3_col4" class="data row3 col4">歐洲</td>
-<td id="T_1e8fc_row3_col5" class="data row3 col5">北歐</td>
-<td id="T_1e8fc_row3_col6" class="data row3 col6">FI</td>
-<td id="T_1e8fc_row3_col7" class="data row3 col7">FIN</td>
+<th id="T_6f354_level0_row3" class="row_heading level0 row3" data-quarto-table-cell-role="th">3</th>
+<td id="T_6f354_row3_col0" class="data row3 col0">🔑中關</td>
+<td id="T_6f354_row3_col1" class="data row3 col1">完全民主</td>
+<td id="T_6f354_row3_col2" class="data row3 col2">🇫🇮</td>
+<td id="T_6f354_row3_col3" class="data row3 col3">芬蘭</td>
+<td id="T_6f354_row3_col4" class="data row3 col4">歐洲</td>
+<td id="T_6f354_row3_col5" class="data row3 col5">北歐</td>
+<td id="T_6f354_row3_col6" class="data row3 col6">FI</td>
+<td id="T_6f354_row3_col7" class="data row3 col7">FIN</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row4" class="row_heading level0 row4" data-quarto-table-cell-role="th">4</th>
-<td id="T_1e8fc_row4_col0" class="data row4 col0">🔑中關</td>
-<td id="T_1e8fc_row4_col1" class="data row4 col1">選舉式民主</td>
-<td id="T_1e8fc_row4_col2" class="data row4 col2">🇺🇦</td>
-<td id="T_1e8fc_row4_col3" class="data row4 col3">烏克蘭</td>
-<td id="T_1e8fc_row4_col4" class="data row4 col4">歐洲</td>
-<td id="T_1e8fc_row4_col5" class="data row4 col5">東歐</td>
-<td id="T_1e8fc_row4_col6" class="data row4 col6">UA</td>
-<td id="T_1e8fc_row4_col7" class="data row4 col7">UKR</td>
+<th id="T_6f354_level0_row4" class="row_heading level0 row4" data-quarto-table-cell-role="th">4</th>
+<td id="T_6f354_row4_col0" class="data row4 col0">🔑中關</td>
+<td id="T_6f354_row4_col1" class="data row4 col1">選舉式民主</td>
+<td id="T_6f354_row4_col2" class="data row4 col2">🇺🇦</td>
+<td id="T_6f354_row4_col3" class="data row4 col3">烏克蘭</td>
+<td id="T_6f354_row4_col4" class="data row4 col4">歐洲</td>
+<td id="T_6f354_row4_col5" class="data row4 col5">東歐</td>
+<td id="T_6f354_row4_col6" class="data row4 col6">UA</td>
+<td id="T_6f354_row4_col7" class="data row4 col7">UKR</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row5" class="row_heading level0 row5" data-quarto-table-cell-role="th">5</th>
-<td id="T_1e8fc_row5_col0" class="data row5 col0">🔑中關</td>
-<td id="T_1e8fc_row5_col1" class="data row5 col1">完全民主</td>
-<td id="T_1e8fc_row5_col2" class="data row5 col2">🇳🇴</td>
-<td id="T_1e8fc_row5_col3" class="data row5 col3">挪威</td>
-<td id="T_1e8fc_row5_col4" class="data row5 col4">歐洲</td>
-<td id="T_1e8fc_row5_col5" class="data row5 col5">北歐</td>
-<td id="T_1e8fc_row5_col6" class="data row5 col6">NO</td>
-<td id="T_1e8fc_row5_col7" class="data row5 col7">NOR</td>
+<th id="T_6f354_level0_row5" class="row_heading level0 row5" data-quarto-table-cell-role="th">5</th>
+<td id="T_6f354_row5_col0" class="data row5 col0">🔑中關</td>
+<td id="T_6f354_row5_col1" class="data row5 col1">完全民主</td>
+<td id="T_6f354_row5_col2" class="data row5 col2">🇳🇴</td>
+<td id="T_6f354_row5_col3" class="data row5 col3">挪威</td>
+<td id="T_6f354_row5_col4" class="data row5 col4">歐洲</td>
+<td id="T_6f354_row5_col5" class="data row5 col5">北歐</td>
+<td id="T_6f354_row5_col6" class="data row5 col6">NO</td>
+<td id="T_6f354_row5_col7" class="data row5 col7">NOR</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row6" class="row_heading level0 row6" data-quarto-table-cell-role="th">6</th>
-<td id="T_1e8fc_row6_col0" class="data row6 col0">🔑中關</td>
-<td id="T_1e8fc_row6_col1" class="data row6 col1">實質民主</td>
-<td id="T_1e8fc_row6_col2" class="data row6 col2">🇮🇱</td>
-<td id="T_1e8fc_row6_col3" class="data row6 col3">以色列</td>
-<td id="T_1e8fc_row6_col4" class="data row6 col4">亞洲</td>
-<td id="T_1e8fc_row6_col5" class="data row6 col5">西亞</td>
-<td id="T_1e8fc_row6_col6" class="data row6 col6">IL</td>
-<td id="T_1e8fc_row6_col7" class="data row6 col7">ISR</td>
+<th id="T_6f354_level0_row6" class="row_heading level0 row6" data-quarto-table-cell-role="th">6</th>
+<td id="T_6f354_row6_col0" class="data row6 col0">🔑中關</td>
+<td id="T_6f354_row6_col1" class="data row6 col1">實質民主</td>
+<td id="T_6f354_row6_col2" class="data row6 col2">🇮🇱</td>
+<td id="T_6f354_row6_col3" class="data row6 col3">以色列</td>
+<td id="T_6f354_row6_col4" class="data row6 col4">亞洲</td>
+<td id="T_6f354_row6_col5" class="data row6 col5">西亞</td>
+<td id="T_6f354_row6_col6" class="data row6 col6">IL</td>
+<td id="T_6f354_row6_col7" class="data row6 col7">ISR</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row7" class="row_heading level0 row7" data-quarto-table-cell-role="th">7</th>
-<td id="T_1e8fc_row7_col0" class="data row7 col0">🔑中關</td>
-<td id="T_1e8fc_row7_col1" class="data row7 col1">非選舉威權</td>
-<td id="T_1e8fc_row7_col2" class="data row7 col2">🇰🇵</td>
-<td id="T_1e8fc_row7_col3" class="data row7 col3">北韓</td>
-<td id="T_1e8fc_row7_col4" class="data row7 col4">亞洲</td>
-<td id="T_1e8fc_row7_col5" class="data row7 col5">東亞</td>
-<td id="T_1e8fc_row7_col6" class="data row7 col6">KP</td>
-<td id="T_1e8fc_row7_col7" class="data row7 col7">PRK</td>
+<th id="T_6f354_level0_row7" class="row_heading level0 row7" data-quarto-table-cell-role="th">7</th>
+<td id="T_6f354_row7_col0" class="data row7 col0">🔑中關</td>
+<td id="T_6f354_row7_col1" class="data row7 col1">非選舉威權</td>
+<td id="T_6f354_row7_col2" class="data row7 col2">🇰🇵</td>
+<td id="T_6f354_row7_col3" class="data row7 col3">北韓</td>
+<td id="T_6f354_row7_col4" class="data row7 col4">亞洲</td>
+<td id="T_6f354_row7_col5" class="data row7 col5">東亞</td>
+<td id="T_6f354_row7_col6" class="data row7 col6">KP</td>
+<td id="T_6f354_row7_col7" class="data row7 col7">PRK</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row8" class="row_heading level0 row8" data-quarto-table-cell-role="th">8</th>
-<td id="T_1e8fc_row8_col0" class="data row8 col0">🔑中關</td>
-<td id="T_1e8fc_row8_col1" class="data row8 col1">混合威權</td>
-<td id="T_1e8fc_row8_col2" class="data row8 col2">🇮🇷</td>
-<td id="T_1e8fc_row8_col3" class="data row8 col3">伊朗</td>
-<td id="T_1e8fc_row8_col4" class="data row8 col4">亞洲</td>
-<td id="T_1e8fc_row8_col5" class="data row8 col5">南亞</td>
-<td id="T_1e8fc_row8_col6" class="data row8 col6">IR</td>
-<td id="T_1e8fc_row8_col7" class="data row8 col7">IRN</td>
+<th id="T_6f354_level0_row8" class="row_heading level0 row8" data-quarto-table-cell-role="th">8</th>
+<td id="T_6f354_row8_col0" class="data row8 col0">🔑中關</td>
+<td id="T_6f354_row8_col1" class="data row8 col1">混合威權</td>
+<td id="T_6f354_row8_col2" class="data row8 col2">🇮🇷</td>
+<td id="T_6f354_row8_col3" class="data row8 col3">伊朗</td>
+<td id="T_6f354_row8_col4" class="data row8 col4">亞洲</td>
+<td id="T_6f354_row8_col5" class="data row8 col5">南亞</td>
+<td id="T_6f354_row8_col6" class="data row8 col6">IR</td>
+<td id="T_6f354_row8_col7" class="data row8 col7">IRN</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row9" class="row_heading level0 row9" data-quarto-table-cell-role="th">9</th>
-<td id="T_1e8fc_row9_col0" class="data row9 col0">🔑中關</td>
-<td id="T_1e8fc_row9_col1" class="data row9 col1">完全民主</td>
-<td id="T_1e8fc_row9_col2" class="data row9 col2">🇮🇪</td>
-<td id="T_1e8fc_row9_col3" class="data row9 col3">愛爾蘭</td>
-<td id="T_1e8fc_row9_col4" class="data row9 col4">歐洲</td>
-<td id="T_1e8fc_row9_col5" class="data row9 col5">北歐</td>
-<td id="T_1e8fc_row9_col6" class="data row9 col6">IE</td>
-<td id="T_1e8fc_row9_col7" class="data row9 col7">IRL</td>
+<th id="T_6f354_level0_row9" class="row_heading level0 row9" data-quarto-table-cell-role="th">9</th>
+<td id="T_6f354_row9_col0" class="data row9 col0">🔑中關</td>
+<td id="T_6f354_row9_col1" class="data row9 col1">完全民主</td>
+<td id="T_6f354_row9_col2" class="data row9 col2">🇮🇪</td>
+<td id="T_6f354_row9_col3" class="data row9 col3">愛爾蘭</td>
+<td id="T_6f354_row9_col4" class="data row9 col4">歐洲</td>
+<td id="T_6f354_row9_col5" class="data row9 col5">北歐</td>
+<td id="T_6f354_row9_col6" class="data row9 col6">IE</td>
+<td id="T_6f354_row9_col7" class="data row9 col7">IRL</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row10" class="row_heading level0 row10" data-quarto-table-cell-role="th">10</th>
-<td id="T_1e8fc_row10_col0" class="data row10 col0">🔑中關</td>
-<td id="T_1e8fc_row10_col1" class="data row10 col1">完全民主</td>
-<td id="T_1e8fc_row10_col2" class="data row10 col2">🇸🇪</td>
-<td id="T_1e8fc_row10_col3" class="data row10 col3">瑞典</td>
-<td id="T_1e8fc_row10_col4" class="data row10 col4">歐洲</td>
-<td id="T_1e8fc_row10_col5" class="data row10 col5">北歐</td>
-<td id="T_1e8fc_row10_col6" class="data row10 col6">SE</td>
-<td id="T_1e8fc_row10_col7" class="data row10 col7">SWE</td>
+<th id="T_6f354_level0_row10" class="row_heading level0 row10" data-quarto-table-cell-role="th">10</th>
+<td id="T_6f354_row10_col0" class="data row10 col0">🔑中關</td>
+<td id="T_6f354_row10_col1" class="data row10 col1">完全民主</td>
+<td id="T_6f354_row10_col2" class="data row10 col2">🇸🇪</td>
+<td id="T_6f354_row10_col3" class="data row10 col3">瑞典</td>
+<td id="T_6f354_row10_col4" class="data row10 col4">歐洲</td>
+<td id="T_6f354_row10_col5" class="data row10 col5">北歐</td>
+<td id="T_6f354_row10_col6" class="data row10 col6">SE</td>
+<td id="T_6f354_row10_col7" class="data row10 col7">SWE</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row11" class="row_heading level0 row11" data-quarto-table-cell-role="th">11</th>
-<td id="T_1e8fc_row11_col0" class="data row11 col0">🔑中關</td>
-<td id="T_1e8fc_row11_col1" class="data row11 col1">非選舉威權</td>
-<td id="T_1e8fc_row11_col2" class="data row11 col2">🇻🇳</td>
-<td id="T_1e8fc_row11_col3" class="data row11 col3">越南</td>
-<td id="T_1e8fc_row11_col4" class="data row11 col4">亞洲</td>
-<td id="T_1e8fc_row11_col5" class="data row11 col5">東南亞</td>
-<td id="T_1e8fc_row11_col6" class="data row11 col6">VN</td>
-<td id="T_1e8fc_row11_col7" class="data row11 col7">VNM</td>
+<th id="T_6f354_level0_row11" class="row_heading level0 row11" data-quarto-table-cell-role="th">11</th>
+<td id="T_6f354_row11_col0" class="data row11 col0">🔑中關</td>
+<td id="T_6f354_row11_col1" class="data row11 col1">非選舉威權</td>
+<td id="T_6f354_row11_col2" class="data row11 col2">🇻🇳</td>
+<td id="T_6f354_row11_col3" class="data row11 col3">越南</td>
+<td id="T_6f354_row11_col4" class="data row11 col4">亞洲</td>
+<td id="T_6f354_row11_col5" class="data row11 col5">東南亞</td>
+<td id="T_6f354_row11_col6" class="data row11 col6">VN</td>
+<td id="T_6f354_row11_col7" class="data row11 col7">VNM</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row12" class="row_heading level0 row12" data-quarto-table-cell-role="th">12</th>
-<td id="T_1e8fc_row12_col0" class="data row12 col0">🔑中關</td>
-<td id="T_1e8fc_row12_col1" class="data row12 col1">選舉式民主</td>
-<td id="T_1e8fc_row12_col2" class="data row12 col2">🇵🇭</td>
-<td id="T_1e8fc_row12_col3" class="data row12 col3">菲律賓</td>
-<td id="T_1e8fc_row12_col4" class="data row12 col4">亞洲</td>
-<td id="T_1e8fc_row12_col5" class="data row12 col5">東南亞</td>
-<td id="T_1e8fc_row12_col6" class="data row12 col6">PH</td>
-<td id="T_1e8fc_row12_col7" class="data row12 col7">PHL</td>
+<th id="T_6f354_level0_row12" class="row_heading level0 row12" data-quarto-table-cell-role="th">12</th>
+<td id="T_6f354_row12_col0" class="data row12 col0">🔑中關</td>
+<td id="T_6f354_row12_col1" class="data row12 col1">選舉式民主</td>
+<td id="T_6f354_row12_col2" class="data row12 col2">🇵🇭</td>
+<td id="T_6f354_row12_col3" class="data row12 col3">菲律賓</td>
+<td id="T_6f354_row12_col4" class="data row12 col4">亞洲</td>
+<td id="T_6f354_row12_col5" class="data row12 col5">東南亞</td>
+<td id="T_6f354_row12_col6" class="data row12 col6">PH</td>
+<td id="T_6f354_row12_col7" class="data row12 col7">PHL</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row13" class="row_heading level0 row13" data-quarto-table-cell-role="th">13</th>
-<td id="T_1e8fc_row13_col0" class="data row13 col0">🔑中關</td>
-<td id="T_1e8fc_row13_col1" class="data row13 col1">選舉式民主</td>
-<td id="T_1e8fc_row13_col2" class="data row13 col2">🇳🇬</td>
-<td id="T_1e8fc_row13_col3" class="data row13 col3">奈及利亞</td>
-<td id="T_1e8fc_row13_col4" class="data row13 col4">非洲</td>
-<td id="T_1e8fc_row13_col5" class="data row13 col5">西非</td>
-<td id="T_1e8fc_row13_col6" class="data row13 col6">NG</td>
-<td id="T_1e8fc_row13_col7" class="data row13 col7">NGA</td>
+<th id="T_6f354_level0_row13" class="row_heading level0 row13" data-quarto-table-cell-role="th">13</th>
+<td id="T_6f354_row13_col0" class="data row13 col0">🔑中關</td>
+<td id="T_6f354_row13_col1" class="data row13 col1">選舉式民主</td>
+<td id="T_6f354_row13_col2" class="data row13 col2">🇳🇬</td>
+<td id="T_6f354_row13_col3" class="data row13 col3">奈及利亞</td>
+<td id="T_6f354_row13_col4" class="data row13 col4">非洲</td>
+<td id="T_6f354_row13_col5" class="data row13 col5">西非</td>
+<td id="T_6f354_row13_col6" class="data row13 col6">NG</td>
+<td id="T_6f354_row13_col7" class="data row13 col7">NGA</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row14" class="row_heading level0 row14" data-quarto-table-cell-role="th">14</th>
-<td id="T_1e8fc_row14_col0" class="data row14 col0">🔑中關</td>
-<td id="T_1e8fc_row14_col1" class="data row14 col1">選舉式民主</td>
-<td id="T_1e8fc_row14_col2" class="data row14 col2">🇰🇪</td>
-<td id="T_1e8fc_row14_col3" class="data row14 col3">肯亞</td>
-<td id="T_1e8fc_row14_col4" class="data row14 col4">非洲</td>
-<td id="T_1e8fc_row14_col5" class="data row14 col5">東非</td>
-<td id="T_1e8fc_row14_col6" class="data row14 col6">KE</td>
-<td id="T_1e8fc_row14_col7" class="data row14 col7">KEN</td>
+<th id="T_6f354_level0_row14" class="row_heading level0 row14" data-quarto-table-cell-role="th">14</th>
+<td id="T_6f354_row14_col0" class="data row14 col0">🔑中關</td>
+<td id="T_6f354_row14_col1" class="data row14 col1">選舉式民主</td>
+<td id="T_6f354_row14_col2" class="data row14 col2">🇰🇪</td>
+<td id="T_6f354_row14_col3" class="data row14 col3">肯亞</td>
+<td id="T_6f354_row14_col4" class="data row14 col4">非洲</td>
+<td id="T_6f354_row14_col5" class="data row14 col5">東非</td>
+<td id="T_6f354_row14_col6" class="data row14 col6">KE</td>
+<td id="T_6f354_row14_col7" class="data row14 col7">KEN</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row15" class="row_heading level0 row15" data-quarto-table-cell-role="th">15</th>
-<td id="T_1e8fc_row15_col0" class="data row15 col0">🔑中關</td>
-<td id="T_1e8fc_row15_col1" class="data row15 col1">選舉式民主</td>
-<td id="T_1e8fc_row15_col2" class="data row15 col2">🇨🇴</td>
-<td id="T_1e8fc_row15_col3" class="data row15 col3">哥倫比亞</td>
-<td id="T_1e8fc_row15_col4" class="data row15 col4">美洲</td>
-<td id="T_1e8fc_row15_col5" class="data row15 col5">南美洲</td>
-<td id="T_1e8fc_row15_col6" class="data row15 col6">CO</td>
-<td id="T_1e8fc_row15_col7" class="data row15 col7">COL</td>
+<th id="T_6f354_level0_row15" class="row_heading level0 row15" data-quarto-table-cell-role="th">15</th>
+<td id="T_6f354_row15_col0" class="data row15 col0">🔑中關</td>
+<td id="T_6f354_row15_col1" class="data row15 col1">選舉式民主</td>
+<td id="T_6f354_row15_col2" class="data row15 col2">🇨🇴</td>
+<td id="T_6f354_row15_col3" class="data row15 col3">哥倫比亞</td>
+<td id="T_6f354_row15_col4" class="data row15 col4">美洲</td>
+<td id="T_6f354_row15_col5" class="data row15 col5">南美洲</td>
+<td id="T_6f354_row15_col6" class="data row15 col6">CO</td>
+<td id="T_6f354_row15_col7" class="data row15 col7">COL</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row16" class="row_heading level0 row16" data-quarto-table-cell-role="th">16</th>
-<td id="T_1e8fc_row16_col0" class="data row16 col0">🗺️中地</td>
-<td id="T_1e8fc_row16_col1" class="data row16 col1">選舉式民主</td>
-<td id="T_1e8fc_row16_col2" class="data row16 col2">🇦🇷</td>
-<td id="T_1e8fc_row16_col3" class="data row16 col3">阿根廷</td>
-<td id="T_1e8fc_row16_col4" class="data row16 col4">美洲</td>
-<td id="T_1e8fc_row16_col5" class="data row16 col5">南美洲</td>
-<td id="T_1e8fc_row16_col6" class="data row16 col6">AR</td>
-<td id="T_1e8fc_row16_col7" class="data row16 col7">ARG</td>
+<th id="T_6f354_level0_row16" class="row_heading level0 row16" data-quarto-table-cell-role="th">16</th>
+<td id="T_6f354_row16_col0" class="data row16 col0">🗺️中地</td>
+<td id="T_6f354_row16_col1" class="data row16 col1">選舉式民主</td>
+<td id="T_6f354_row16_col2" class="data row16 col2">🇦🇷</td>
+<td id="T_6f354_row16_col3" class="data row16 col3">阿根廷</td>
+<td id="T_6f354_row16_col4" class="data row16 col4">美洲</td>
+<td id="T_6f354_row16_col5" class="data row16 col5">南美洲</td>
+<td id="T_6f354_row16_col6" class="data row16 col6">AR</td>
+<td id="T_6f354_row16_col7" class="data row16 col7">ARG</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row17" class="row_heading level0 row17" data-quarto-table-cell-role="th">17</th>
-<td id="T_1e8fc_row17_col0" class="data row17 col0">🗺️中地</td>
-<td id="T_1e8fc_row17_col1" class="data row17 col1">完全民主</td>
-<td id="T_1e8fc_row17_col2" class="data row17 col2">🇦🇺</td>
-<td id="T_1e8fc_row17_col3" class="data row17 col3">澳洲</td>
-<td id="T_1e8fc_row17_col4" class="data row17 col4">大洋洲</td>
-<td id="T_1e8fc_row17_col5" class="data row17 col5">澳大拉西亞</td>
-<td id="T_1e8fc_row17_col6" class="data row17 col6">AU</td>
-<td id="T_1e8fc_row17_col7" class="data row17 col7">AUS</td>
+<th id="T_6f354_level0_row17" class="row_heading level0 row17" data-quarto-table-cell-role="th">17</th>
+<td id="T_6f354_row17_col0" class="data row17 col0">🗺️中地</td>
+<td id="T_6f354_row17_col1" class="data row17 col1">完全民主</td>
+<td id="T_6f354_row17_col2" class="data row17 col2">🇦🇺</td>
+<td id="T_6f354_row17_col3" class="data row17 col3">澳洲</td>
+<td id="T_6f354_row17_col4" class="data row17 col4">大洋洲</td>
+<td id="T_6f354_row17_col5" class="data row17 col5">澳大拉西亞</td>
+<td id="T_6f354_row17_col6" class="data row17 col6">AU</td>
+<td id="T_6f354_row17_col7" class="data row17 col7">AUS</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row18" class="row_heading level0 row18" data-quarto-table-cell-role="th">18</th>
-<td id="T_1e8fc_row18_col0" class="data row18 col0">🗺️中地</td>
-<td id="T_1e8fc_row18_col1" class="data row18 col1">選舉式民主</td>
-<td id="T_1e8fc_row18_col2" class="data row18 col2">🇧🇷</td>
-<td id="T_1e8fc_row18_col3" class="data row18 col3">巴西</td>
-<td id="T_1e8fc_row18_col4" class="data row18 col4">美洲</td>
-<td id="T_1e8fc_row18_col5" class="data row18 col5">南美洲</td>
-<td id="T_1e8fc_row18_col6" class="data row18 col6">BR</td>
-<td id="T_1e8fc_row18_col7" class="data row18 col7">BRA</td>
+<th id="T_6f354_level0_row18" class="row_heading level0 row18" data-quarto-table-cell-role="th">18</th>
+<td id="T_6f354_row18_col0" class="data row18 col0">🗺️中地</td>
+<td id="T_6f354_row18_col1" class="data row18 col1">選舉式民主</td>
+<td id="T_6f354_row18_col2" class="data row18 col2">🇧🇷</td>
+<td id="T_6f354_row18_col3" class="data row18 col3">巴西</td>
+<td id="T_6f354_row18_col4" class="data row18 col4">美洲</td>
+<td id="T_6f354_row18_col5" class="data row18 col5">南美洲</td>
+<td id="T_6f354_row18_col6" class="data row18 col6">BR</td>
+<td id="T_6f354_row18_col7" class="data row18 col7">BRA</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row19" class="row_heading level0 row19" data-quarto-table-cell-role="th">19</th>
-<td id="T_1e8fc_row19_col0" class="data row19 col0">🗺️中地</td>
-<td id="T_1e8fc_row19_col1" class="data row19 col1">完全民主</td>
-<td id="T_1e8fc_row19_col2" class="data row19 col2">🇨🇦</td>
-<td id="T_1e8fc_row19_col3" class="data row19 col3">加拿大</td>
-<td id="T_1e8fc_row19_col4" class="data row19 col4">美洲</td>
-<td id="T_1e8fc_row19_col5" class="data row19 col5">北美洲</td>
-<td id="T_1e8fc_row19_col6" class="data row19 col6">CA</td>
-<td id="T_1e8fc_row19_col7" class="data row19 col7">CAN</td>
+<th id="T_6f354_level0_row19" class="row_heading level0 row19" data-quarto-table-cell-role="th">19</th>
+<td id="T_6f354_row19_col0" class="data row19 col0">🗺️中地</td>
+<td id="T_6f354_row19_col1" class="data row19 col1">完全民主</td>
+<td id="T_6f354_row19_col2" class="data row19 col2">🇨🇦</td>
+<td id="T_6f354_row19_col3" class="data row19 col3">加拿大</td>
+<td id="T_6f354_row19_col4" class="data row19 col4">美洲</td>
+<td id="T_6f354_row19_col5" class="data row19 col5">北美洲</td>
+<td id="T_6f354_row19_col6" class="data row19 col6">CA</td>
+<td id="T_6f354_row19_col7" class="data row19 col7">CAN</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row20" class="row_heading level0 row20" data-quarto-table-cell-role="th">20</th>
-<td id="T_1e8fc_row20_col0" class="data row20 col0">🗺️中地</td>
-<td id="T_1e8fc_row20_col1" class="data row20 col1">選舉式民主</td>
-<td id="T_1e8fc_row20_col2" class="data row20 col2">🇮🇳</td>
-<td id="T_1e8fc_row20_col3" class="data row20 col3">印度</td>
-<td id="T_1e8fc_row20_col4" class="data row20 col4">亞洲</td>
-<td id="T_1e8fc_row20_col5" class="data row20 col5">南亞</td>
-<td id="T_1e8fc_row20_col6" class="data row20 col6">IN</td>
-<td id="T_1e8fc_row20_col7" class="data row20 col7">IND</td>
+<th id="T_6f354_level0_row20" class="row_heading level0 row20" data-quarto-table-cell-role="th">20</th>
+<td id="T_6f354_row20_col0" class="data row20 col0">🗺️中地</td>
+<td id="T_6f354_row20_col1" class="data row20 col1">選舉式民主</td>
+<td id="T_6f354_row20_col2" class="data row20 col2">🇮🇳</td>
+<td id="T_6f354_row20_col3" class="data row20 col3">印度</td>
+<td id="T_6f354_row20_col4" class="data row20 col4">亞洲</td>
+<td id="T_6f354_row20_col5" class="data row20 col5">南亞</td>
+<td id="T_6f354_row20_col6" class="data row20 col6">IN</td>
+<td id="T_6f354_row20_col7" class="data row20 col7">IND</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row21" class="row_heading level0 row21" data-quarto-table-cell-role="th">21</th>
-<td id="T_1e8fc_row21_col0" class="data row21 col0">🗺️中地</td>
-<td id="T_1e8fc_row21_col1" class="data row21 col1">選舉式民主</td>
-<td id="T_1e8fc_row21_col2" class="data row21 col2">🇮🇩</td>
-<td id="T_1e8fc_row21_col3" class="data row21 col3">印尼</td>
-<td id="T_1e8fc_row21_col4" class="data row21 col4">亞洲</td>
-<td id="T_1e8fc_row21_col5" class="data row21 col5">東南亞</td>
-<td id="T_1e8fc_row21_col6" class="data row21 col6">ID</td>
-<td id="T_1e8fc_row21_col7" class="data row21 col7">IDN</td>
+<th id="T_6f354_level0_row21" class="row_heading level0 row21" data-quarto-table-cell-role="th">21</th>
+<td id="T_6f354_row21_col0" class="data row21 col0">🗺️中地</td>
+<td id="T_6f354_row21_col1" class="data row21 col1">選舉式民主</td>
+<td id="T_6f354_row21_col2" class="data row21 col2">🇮🇩</td>
+<td id="T_6f354_row21_col3" class="data row21 col3">印尼</td>
+<td id="T_6f354_row21_col4" class="data row21 col4">亞洲</td>
+<td id="T_6f354_row21_col5" class="data row21 col5">東南亞</td>
+<td id="T_6f354_row21_col6" class="data row21 col6">ID</td>
+<td id="T_6f354_row21_col7" class="data row21 col7">IDN</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row22" class="row_heading level0 row22" data-quarto-table-cell-role="th">22</th>
-<td id="T_1e8fc_row22_col0" class="data row22 col0">🗺️中地</td>
-<td id="T_1e8fc_row22_col1" class="data row22 col1">完全民主</td>
-<td id="T_1e8fc_row22_col2" class="data row22 col2">🇮🇹</td>
-<td id="T_1e8fc_row22_col3" class="data row22 col3">義大利</td>
-<td id="T_1e8fc_row22_col4" class="data row22 col4">歐洲</td>
-<td id="T_1e8fc_row22_col5" class="data row22 col5">南歐</td>
-<td id="T_1e8fc_row22_col6" class="data row22 col6">IT</td>
-<td id="T_1e8fc_row22_col7" class="data row22 col7">ITA</td>
+<th id="T_6f354_level0_row22" class="row_heading level0 row22" data-quarto-table-cell-role="th">22</th>
+<td id="T_6f354_row22_col0" class="data row22 col0">🗺️中地</td>
+<td id="T_6f354_row22_col1" class="data row22 col1">完全民主</td>
+<td id="T_6f354_row22_col2" class="data row22 col2">🇮🇹</td>
+<td id="T_6f354_row22_col3" class="data row22 col3">義大利</td>
+<td id="T_6f354_row22_col4" class="data row22 col4">歐洲</td>
+<td id="T_6f354_row22_col5" class="data row22 col5">南歐</td>
+<td id="T_6f354_row22_col6" class="data row22 col6">IT</td>
+<td id="T_6f354_row22_col7" class="data row22 col7">ITA</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row23" class="row_heading level0 row23" data-quarto-table-cell-role="th">23</th>
-<td id="T_1e8fc_row23_col0" class="data row23 col0">🗺️中地</td>
-<td id="T_1e8fc_row23_col1" class="data row23 col1">完全民主</td>
-<td id="T_1e8fc_row23_col2" class="data row23 col2">🇰🇷</td>
-<td id="T_1e8fc_row23_col3" class="data row23 col3">南韓</td>
-<td id="T_1e8fc_row23_col4" class="data row23 col4">亞洲</td>
-<td id="T_1e8fc_row23_col5" class="data row23 col5">東亞</td>
-<td id="T_1e8fc_row23_col6" class="data row23 col6">KR</td>
-<td id="T_1e8fc_row23_col7" class="data row23 col7">KOR</td>
+<th id="T_6f354_level0_row23" class="row_heading level0 row23" data-quarto-table-cell-role="th">23</th>
+<td id="T_6f354_row23_col0" class="data row23 col0">🗺️中地</td>
+<td id="T_6f354_row23_col1" class="data row23 col1">完全民主</td>
+<td id="T_6f354_row23_col2" class="data row23 col2">🇰🇷</td>
+<td id="T_6f354_row23_col3" class="data row23 col3">南韓</td>
+<td id="T_6f354_row23_col4" class="data row23 col4">亞洲</td>
+<td id="T_6f354_row23_col5" class="data row23 col5">東亞</td>
+<td id="T_6f354_row23_col6" class="data row23 col6">KR</td>
+<td id="T_6f354_row23_col7" class="data row23 col7">KOR</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row24" class="row_heading level0 row24" data-quarto-table-cell-role="th">24</th>
-<td id="T_1e8fc_row24_col0" class="data row24 col0">🗺️中地</td>
-<td id="T_1e8fc_row24_col1" class="data row24 col1">選舉式民主</td>
-<td id="T_1e8fc_row24_col2" class="data row24 col2">🇲🇽</td>
-<td id="T_1e8fc_row24_col3" class="data row24 col3">墨西哥</td>
-<td id="T_1e8fc_row24_col4" class="data row24 col4">美洲</td>
-<td id="T_1e8fc_row24_col5" class="data row24 col5">中美洲</td>
-<td id="T_1e8fc_row24_col6" class="data row24 col6">MX</td>
-<td id="T_1e8fc_row24_col7" class="data row24 col7">MEX</td>
+<th id="T_6f354_level0_row24" class="row_heading level0 row24" data-quarto-table-cell-role="th">24</th>
+<td id="T_6f354_row24_col0" class="data row24 col0">🗺️中地</td>
+<td id="T_6f354_row24_col1" class="data row24 col1">選舉式民主</td>
+<td id="T_6f354_row24_col2" class="data row24 col2">🇲🇽</td>
+<td id="T_6f354_row24_col3" class="data row24 col3">墨西哥</td>
+<td id="T_6f354_row24_col4" class="data row24 col4">美洲</td>
+<td id="T_6f354_row24_col5" class="data row24 col5">中美洲</td>
+<td id="T_6f354_row24_col6" class="data row24 col6">MX</td>
+<td id="T_6f354_row24_col7" class="data row24 col7">MEX</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row25" class="row_heading level0 row25" data-quarto-table-cell-role="th">25</th>
-<td id="T_1e8fc_row25_col0" class="data row25 col0">🗺️中地</td>
-<td id="T_1e8fc_row25_col1" class="data row25 col1">選舉式民主</td>
-<td id="T_1e8fc_row25_col2" class="data row25 col2">🇵🇱</td>
-<td id="T_1e8fc_row25_col3" class="data row25 col3">波蘭</td>
-<td id="T_1e8fc_row25_col4" class="data row25 col4">歐洲</td>
-<td id="T_1e8fc_row25_col5" class="data row25 col5">東歐</td>
-<td id="T_1e8fc_row25_col6" class="data row25 col6">PL</td>
-<td id="T_1e8fc_row25_col7" class="data row25 col7">POL</td>
+<th id="T_6f354_level0_row25" class="row_heading level0 row25" data-quarto-table-cell-role="th">25</th>
+<td id="T_6f354_row25_col0" class="data row25 col0">🗺️中地</td>
+<td id="T_6f354_row25_col1" class="data row25 col1">選舉式民主</td>
+<td id="T_6f354_row25_col2" class="data row25 col2">🇵🇱</td>
+<td id="T_6f354_row25_col3" class="data row25 col3">波蘭</td>
+<td id="T_6f354_row25_col4" class="data row25 col4">歐洲</td>
+<td id="T_6f354_row25_col5" class="data row25 col5">東歐</td>
+<td id="T_6f354_row25_col6" class="data row25 col6">PL</td>
+<td id="T_6f354_row25_col7" class="data row25 col7">POL</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row26" class="row_heading level0 row26" data-quarto-table-cell-role="th">26</th>
-<td id="T_1e8fc_row26_col0" class="data row26 col0">🗺️中地</td>
-<td id="T_1e8fc_row26_col1" class="data row26 col1">非選舉威權</td>
-<td id="T_1e8fc_row26_col2" class="data row26 col2">🇸🇦</td>
-<td id="T_1e8fc_row26_col3" class="data row26 col3">沙烏地阿拉伯</td>
-<td id="T_1e8fc_row26_col4" class="data row26 col4">亞洲</td>
-<td id="T_1e8fc_row26_col5" class="data row26 col5">西亞</td>
-<td id="T_1e8fc_row26_col6" class="data row26 col6">SA</td>
-<td id="T_1e8fc_row26_col7" class="data row26 col7">SAU</td>
+<th id="T_6f354_level0_row26" class="row_heading level0 row26" data-quarto-table-cell-role="th">26</th>
+<td id="T_6f354_row26_col0" class="data row26 col0">🗺️中地</td>
+<td id="T_6f354_row26_col1" class="data row26 col1">非選舉威權</td>
+<td id="T_6f354_row26_col2" class="data row26 col2">🇸🇦</td>
+<td id="T_6f354_row26_col3" class="data row26 col3">沙烏地阿拉伯</td>
+<td id="T_6f354_row26_col4" class="data row26 col4">亞洲</td>
+<td id="T_6f354_row26_col5" class="data row26 col5">西亞</td>
+<td id="T_6f354_row26_col6" class="data row26 col6">SA</td>
+<td id="T_6f354_row26_col7" class="data row26 col7">SAU</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row27" class="row_heading level0 row27" data-quarto-table-cell-role="th">27</th>
-<td id="T_1e8fc_row27_col0" class="data row27 col0">🗺️中地</td>
-<td id="T_1e8fc_row27_col1" class="data row27 col1">選舉式民主</td>
-<td id="T_1e8fc_row27_col2" class="data row27 col2">🇿🇦</td>
-<td id="T_1e8fc_row27_col3" class="data row27 col3">南非</td>
-<td id="T_1e8fc_row27_col4" class="data row27 col4">非洲</td>
-<td id="T_1e8fc_row27_col5" class="data row27 col5">南非 (區域)</td>
-<td id="T_1e8fc_row27_col6" class="data row27 col6">ZA</td>
-<td id="T_1e8fc_row27_col7" class="data row27 col7">ZAF</td>
+<th id="T_6f354_level0_row27" class="row_heading level0 row27" data-quarto-table-cell-role="th">27</th>
+<td id="T_6f354_row27_col0" class="data row27 col0">🗺️中地</td>
+<td id="T_6f354_row27_col1" class="data row27 col1">選舉式民主</td>
+<td id="T_6f354_row27_col2" class="data row27 col2">🇿🇦</td>
+<td id="T_6f354_row27_col3" class="data row27 col3">南非</td>
+<td id="T_6f354_row27_col4" class="data row27 col4">非洲</td>
+<td id="T_6f354_row27_col5" class="data row27 col5">南非 (區域)</td>
+<td id="T_6f354_row27_col6" class="data row27 col6">ZA</td>
+<td id="T_6f354_row27_col7" class="data row27 col7">ZAF</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row28" class="row_heading level0 row28" data-quarto-table-cell-role="th">28</th>
-<td id="T_1e8fc_row28_col0" class="data row28 col0">🗺️中地</td>
-<td id="T_1e8fc_row28_col1" class="data row28 col1">多黨威權</td>
-<td id="T_1e8fc_row28_col2" class="data row28 col2">🇹🇷</td>
-<td id="T_1e8fc_row28_col3" class="data row28 col3">土耳其</td>
-<td id="T_1e8fc_row28_col4" class="data row28 col4">亞洲</td>
-<td id="T_1e8fc_row28_col5" class="data row28 col5">西亞</td>
-<td id="T_1e8fc_row28_col6" class="data row28 col6">TR</td>
-<td id="T_1e8fc_row28_col7" class="data row28 col7">TUR</td>
+<th id="T_6f354_level0_row28" class="row_heading level0 row28" data-quarto-table-cell-role="th">28</th>
+<td id="T_6f354_row28_col0" class="data row28 col0">🗺️中地</td>
+<td id="T_6f354_row28_col1" class="data row28 col1">多黨威權</td>
+<td id="T_6f354_row28_col2" class="data row28 col2">🇹🇷</td>
+<td id="T_6f354_row28_col3" class="data row28 col3">土耳其</td>
+<td id="T_6f354_row28_col4" class="data row28 col4">亞洲</td>
+<td id="T_6f354_row28_col5" class="data row28 col5">西亞</td>
+<td id="T_6f354_row28_col6" class="data row28 col6">TR</td>
+<td id="T_6f354_row28_col7" class="data row28 col7">TUR</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row29" class="row_heading level0 row29" data-quarto-table-cell-role="th">29</th>
-<td id="T_1e8fc_row29_col0" class="data row29 col0">⏫中上</td>
-<td id="T_1e8fc_row29_col1" class="data row29 col1">完全民主</td>
-<td id="T_1e8fc_row29_col2" class="data row29 col2">🇬🇧</td>
-<td id="T_1e8fc_row29_col3" class="data row29 col3">英國</td>
-<td id="T_1e8fc_row29_col4" class="data row29 col4">歐洲</td>
-<td id="T_1e8fc_row29_col5" class="data row29 col5">北歐</td>
-<td id="T_1e8fc_row29_col6" class="data row29 col6">GB</td>
-<td id="T_1e8fc_row29_col7" class="data row29 col7">GBR</td>
+<th id="T_6f354_level0_row29" class="row_heading level0 row29" data-quarto-table-cell-role="th">29</th>
+<td id="T_6f354_row29_col0" class="data row29 col0">⏫中上</td>
+<td id="T_6f354_row29_col1" class="data row29 col1">完全民主</td>
+<td id="T_6f354_row29_col2" class="data row29 col2">🇬🇧</td>
+<td id="T_6f354_row29_col3" class="data row29 col3">英國</td>
+<td id="T_6f354_row29_col4" class="data row29 col4">歐洲</td>
+<td id="T_6f354_row29_col5" class="data row29 col5">北歐</td>
+<td id="T_6f354_row29_col6" class="data row29 col6">GB</td>
+<td id="T_6f354_row29_col7" class="data row29 col7">GBR</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row30" class="row_heading level0 row30" data-quarto-table-cell-role="th">30</th>
-<td id="T_1e8fc_row30_col0" class="data row30 col0">⏫中上</td>
-<td id="T_1e8fc_row30_col1" class="data row30 col1">完全民主</td>
-<td id="T_1e8fc_row30_col2" class="data row30 col2">🇫🇷</td>
-<td id="T_1e8fc_row30_col3" class="data row30 col3">法國</td>
-<td id="T_1e8fc_row30_col4" class="data row30 col4">歐洲</td>
-<td id="T_1e8fc_row30_col5" class="data row30 col5">西歐</td>
-<td id="T_1e8fc_row30_col6" class="data row30 col6">FR</td>
-<td id="T_1e8fc_row30_col7" class="data row30 col7">FRA</td>
+<th id="T_6f354_level0_row30" class="row_heading level0 row30" data-quarto-table-cell-role="th">30</th>
+<td id="T_6f354_row30_col0" class="data row30 col0">⏫中上</td>
+<td id="T_6f354_row30_col1" class="data row30 col1">完全民主</td>
+<td id="T_6f354_row30_col2" class="data row30 col2">🇫🇷</td>
+<td id="T_6f354_row30_col3" class="data row30 col3">法國</td>
+<td id="T_6f354_row30_col4" class="data row30 col4">歐洲</td>
+<td id="T_6f354_row30_col5" class="data row30 col5">西歐</td>
+<td id="T_6f354_row30_col6" class="data row30 col6">FR</td>
+<td id="T_6f354_row30_col7" class="data row30 col7">FRA</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row31" class="row_heading level0 row31" data-quarto-table-cell-role="th">31</th>
-<td id="T_1e8fc_row31_col0" class="data row31 col0">⏫中上</td>
-<td id="T_1e8fc_row31_col1" class="data row31 col1">非選舉威權</td>
-<td id="T_1e8fc_row31_col2" class="data row31 col2">🇷🇺</td>
-<td id="T_1e8fc_row31_col3" class="data row31 col3">俄羅斯</td>
-<td id="T_1e8fc_row31_col4" class="data row31 col4">歐洲</td>
-<td id="T_1e8fc_row31_col5" class="data row31 col5">東歐</td>
-<td id="T_1e8fc_row31_col6" class="data row31 col6">RU</td>
-<td id="T_1e8fc_row31_col7" class="data row31 col7">RUS</td>
+<th id="T_6f354_level0_row31" class="row_heading level0 row31" data-quarto-table-cell-role="th">31</th>
+<td id="T_6f354_row31_col0" class="data row31 col0">⏫中上</td>
+<td id="T_6f354_row31_col1" class="data row31 col1">非選舉威權</td>
+<td id="T_6f354_row31_col2" class="data row31 col2">🇷🇺</td>
+<td id="T_6f354_row31_col3" class="data row31 col3">俄羅斯</td>
+<td id="T_6f354_row31_col4" class="data row31 col4">歐洲</td>
+<td id="T_6f354_row31_col5" class="data row31 col5">東歐</td>
+<td id="T_6f354_row31_col6" class="data row31 col6">RU</td>
+<td id="T_6f354_row31_col7" class="data row31 col7">RUS</td>
 </tr>
 <tr class="odd">
-<th id="T_1e8fc_level0_row32" class="row_heading level0 row32" data-quarto-table-cell-role="th">32</th>
-<td id="T_1e8fc_row32_col0" class="data row32 col0">⏫中上</td>
-<td id="T_1e8fc_row32_col1" class="data row32 col1">完全民主</td>
-<td id="T_1e8fc_row32_col2" class="data row32 col2">🇩🇪</td>
-<td id="T_1e8fc_row32_col3" class="data row32 col3">德國</td>
-<td id="T_1e8fc_row32_col4" class="data row32 col4">歐洲</td>
-<td id="T_1e8fc_row32_col5" class="data row32 col5">西歐</td>
-<td id="T_1e8fc_row32_col6" class="data row32 col6">DE</td>
-<td id="T_1e8fc_row32_col7" class="data row32 col7">DEU</td>
+<th id="T_6f354_level0_row32" class="row_heading level0 row32" data-quarto-table-cell-role="th">32</th>
+<td id="T_6f354_row32_col0" class="data row32 col0">⏫中上</td>
+<td id="T_6f354_row32_col1" class="data row32 col1">完全民主</td>
+<td id="T_6f354_row32_col2" class="data row32 col2">🇩🇪</td>
+<td id="T_6f354_row32_col3" class="data row32 col3">德國</td>
+<td id="T_6f354_row32_col4" class="data row32 col4">歐洲</td>
+<td id="T_6f354_row32_col5" class="data row32 col5">西歐</td>
+<td id="T_6f354_row32_col6" class="data row32 col6">DE</td>
+<td id="T_6f354_row32_col7" class="data row32 col7">DEU</td>
 </tr>
 <tr class="even">
-<th id="T_1e8fc_level0_row33" class="row_heading level0 row33" data-quarto-table-cell-role="th">33</th>
-<td id="T_1e8fc_row33_col0" class="data row33 col0">⏫中上</td>
-<td id="T_1e8fc_row33_col1" class="data row33 col1">完全民主</td>
-<td id="T_1e8fc_row33_col2" class="data row33 col2">🇯🇵</td>
-<td id="T_1e8fc_row33_col3" class="data row33 col3">日本</td>
-<td id="T_1e8fc_row33_col4" class="data row33 col4">亞洲</td>
-<td id="T_1e8fc_row33_col5" class="data row33 col5">東亞</td>
-<td id="T_1e8fc_row33_col6" class="data row33 col6">JP</td>
-<td id="T_1e8fc_row33_col7" class="data row33 col7">JPN</td>
+<th id="T_6f354_level0_row33" class="row_heading level0 row33" data-quarto-table-cell-role="th">33</th>
+<td id="T_6f354_row33_col0" class="data row33 col0">⏫中上</td>
+<td id="T_6f354_row33_col1" class="data row33 col1">完全民主</td>
+<td id="T_6f354_row33_col2" class="data row33 col2">🇯🇵</td>
+<td id="T_6f354_row33_col3" class="data row33 col3">日本</td>
+<td id="T_6f354_row33_col4" class="data row33 col4">亞洲</td>
+<td id="T_6f354_row33_col5" class="data row33 col5">東亞</td>
+<td id="T_6f354_row33_col6" class="data row33 col6">JP</td>
+<td id="T_6f354_row33_col7" class="data row33 col7">JPN</td>
 </tr>
 </tbody>
 </table>
@@ -2105,15 +2113,50 @@ window.addEventListener('DOMContentLoaded', () => {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "切换深色模式");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "切换深色模式");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -2187,12 +2230,13 @@ window.addEventListener('DOMContentLoaded', () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/mid\.frmai\.life");
+        var filterRegex = new RegExp("https:\/\/midpwr\.footprints\.cv");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -2201,8 +2245,69 @@ window.addEventListener('DOMContentLoaded', () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -2216,6 +2321,7 @@ window.addEventListener('DOMContentLoaded', () => {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2378,44 +2484,54 @@ window.addEventListener('DOMContentLoaded', () => {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2513,6 +2629,9 @@ window.addEventListener('DOMContentLoaded', () => {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"可滚动的代码","output":"可滚动的输出"};
   </script>
 </div> <!-- /content -->
 
