@@ -1,4 +1,5 @@
-#execute:
+execute:
+  freeze: auto
 #  python: "C:/ProgramData/miniconda3/envs/mygeocompy/python.exe"
 encoding: "UTF-8"
 lang: zh-hant
