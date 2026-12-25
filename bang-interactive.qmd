@@ -97,8 +97,8 @@ const GLOBE_CONFIG = {
     CLOSE_DISTANCE:  200 * 1.2,   // ~240
     // Resource URLs
     TOPO_URL: "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
-    ISO_MAP_URL: "https://mid.frmai.life/resources/iso_map.json",
-    SAT_TEXTURE_URL: "https://mid.frmai.life/images/earth-blue-marble-maritime.png",
+    ISO_MAP_URL: "https://midpwr.footprints.cv/resources/iso_map.json",
+    SAT_TEXTURE_URL: "https://midpwr.footprints.cv/images/earth-blue-marble-maritime.png",
     //TOPO_URL: "https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson",
 };
 

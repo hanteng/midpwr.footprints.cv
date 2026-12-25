@@ -8,7 +8,7 @@ categories:
   - 地緣政治
   - 新世界秩序
   - 基於價值的現實主義
-description: 強調歐洲的「**歷史假期已經結束**」，芬蘭總統**亞歷山大·史塔布**倡導「**基於價值的現實主義**」外交政策，並推動芬蘭加入北約，以實力（Power）應對俄羅斯的威脅。其行動及論述展示了🇫🇮芬蘭作為[🔑中關強權](https://mid.frmai.life/experts/middlep/Critical-Middle-Powers/index.qmd)的國策力。其 EUI 講座系列《新世界（失）秩序》（The New World (Dis)Order）將出版。
+description: 強調歐洲的「**歷史假期已經結束**」，芬蘭總統**亞歷山大·史塔布**倡導「**基於價值的現實主義**」外交政策，並推動芬蘭加入北約，以實力（Power）應對俄羅斯的威脅。其行動及論述展示了🇫🇮芬蘭作為[🔑中關強權](https://midpwr.footprints.cv/experts/middlep/Critical-Middle-Powers/index.qmd)的國策力。其 EUI 講座系列《新世界（失）秩序》（The New World (Dis)Order）將出版。
 tags:
   - 🇫🇮芬蘭
   - 🔑中關強權
