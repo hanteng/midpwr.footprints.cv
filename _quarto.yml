@@ -12,6 +12,10 @@ project:
   type: website
   resources:
     - google7636f211f1ba78e3.html
+    - CNAME
+    - resources/iso_map.json
+    - images/earth-blue-marble-maritime.png
+    - assets/fonts/ # 💡 CRITICAL: copy the entire fonts folder
   render:
     - "*.qmd"
     - "*.md"
@@ -19,12 +23,6 @@ project:
     - "!images_creation/"  
     - "!*.qmd.md"
     - "!*.drafts.md"
-
-resources:
-  - resources/iso_map.json
-  - images/earth-blue-marble-maritime.png
-  - assets/fonts/
-  # 💡 CRITICAL: copy the entire fonts folder
 
 params:
   iso_map: resources/iso_map.json
