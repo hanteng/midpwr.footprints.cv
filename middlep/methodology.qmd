@@ -1,0 +1,110 @@
+---
+title: "分類法"
+subtitle: "(revise when finish all)"
+author: "AI 助理〜廖漢騰指引"
+date: "2026-12-26"
+lang: zh-Hant
+keywords:
+  - 分類法
+  - 開放科學
+---
+
+## 🧭 分類方法
+
+本研究以地緣政治（geopolitical）及地緣經濟（geo-economic）為分析角度，帶入層次化的工業化及全球化歷史視野，並採開放科學方法：編碼本、提示詞、各模型原始編碼結果、裁決紀錄均公開於 [hanteng/factbook.json](https://github.com/hanteng/factbook.json)，供研究者覆核與重做。
+
+### 六級架構（Six-Tier Framework）
+
+| 代碼 | 名稱 | 判準摘要 | 數量 |
+|---|---|---|---:|
+| `SP` | 超級強權（Super Power） | 兩極體系主導：GDP 占全球逾 15%、全球投射與規則制定能力 | 2 |
+| `MP1_MAJOR` | 中「上」強權（Major Power） | 安理會 P5 核威懾，**或**頂尖 G7 工業、金融與規範性國策能力（Statecraft Capacity） | 5 |
+| `MP2_PRINCIPAL` | 中「地」強權（Principal Regional & Domain Power） | G20 主權成員，或大型經濟體兼區域核心 | 15 |
+| `MP3_CRITICAL` | 中「關」強權（Critical Substantive Middle Power） | 前線熱點（Flashpoint）、咽喉樞紐（Chokepoint）或新興供應鏈節點（Emerging Node） | 24 |
+| `ROW_SOVEREIGN` | 一般主權國家（Rest of World） | 其餘主權國家 | 150 |
+| `TERRITORY` | 非獨立領土（Non-sovereign Territory） | 不具獨立主權 | 58 |
+
+另有 8 筆 `AGGREGATE`，實為來源資料中的佔位列（`EE`、`OO`、`XO`、`XQ`、`ZH`、`ZN`、`XX`、`CATEGORIES`），不對應任何實體，分析時應排除。資料集共 262 列。
+
+判定採**決策樹（Decision Tree）**，由上而下，符合第一條即停止：主權篩選（Sovereignty Gate）→ `SP` → `MP1` → `MP2` → `MP3` → 一般主權國家。義大利因影響範圍以歐洲與地中海為主，且無核武、體系規模未達前段，歸入 `MP2`。
+
+### 兩個正交維度（Orthogonal Dimensions）
+
+- **能動機制**：權力如何行使。包括自主斡旋者（Autonomous Broker）、咽喉守門人（Chokepoint Gatekeeper）、前線熱點（Frontline Flashpoint）、被動註冊樞紐（Passive Domicile）、區域常態型（Regional Standard）。
+- **秩序取向**：對現行國際秩序的態度。包括現狀核心派（Status Quo Core）、避險橋樑派（Hedging Bridge）、修正主義挑戰者（Revisionist Contester）。
+
+理論基礎結合位置／地緣經濟觀點（如 Farrell 與 Newman 的「武器化互賴」，Weaponized Interdependence），以及行為面中等強權理論（如利基外交 Niche Diplomacy、傳統／新興中等強權之分）。
+
+## 🤖 多模型 LLM 編碼與人工裁決
+
+本研究讓多個大型語言模型（LLM）擔任**獨立編碼員（LLM-as-annotator）**，依同一編碼本做演繹式編碼，再由研究者裁決分歧。模型在此是產生標籤，而非評判他者的輸出，故不稱 LLM-as-judge。
+
+### 流程
+
+1. **編碼本**：[`SKILL.md`](https://github.com/hanteng/factbook.json/blob/master/.agents/skills/middle-power-classifier/SKILL.md)（v1.2，另有繁體中文版）。
+2. **分派**：[`01_hitl_prompt_dispatcher.py`](https://github.com/hanteng/factbook.json/blob/master/.scripts/01_hitl_prompt_dispatcher.py) 提供 Gemini、Claude、GitHub Copilot 各自的提示詞，由研究者手動貼入執行，並檢查回傳檔案的欄位與列數。三者提示詞措辭不完全相同。
+3. **比對與裁決**（human-in-the-loop）：[`02_hitl_consensus_resolver.py`](https://github.com/hanteng/factbook.json/blob/master/.scripts/02_hitl_consensus_resolver.py) 比對 `power_tier`、`agency_mechanism`、`order_orientation` 三欄。
+
+### 共識層級
+
+| 層級 | 定義 | 處理 | 列數 |
+|---|---|---|---:|
+| `unanimous` | 三欄全數一致 | 自動接受 | 86 |
+| `rough_consensus` | 層級一致，其他維度有分歧 | 人工裁決 | 168 |
+| `majority_consensus` | 層級僅多數一致 | 人工裁決 | 8 |
+| `no_consensus` | 層級無多數 | 人工裁決 | 0 |
+
+人工裁決共 176 列：採 Gemini 171 列、Claude 1 列、Copilot 1 列，人工改寫 3 列。
+
+### 共識優先、區辨邊界的裁決設計
+
+本研究區分兩種裁決工作：
+
+- **跨界協調（boundary-spanning）**：模型對層級已有共識，研究者處理能動機制或秩序取向上的不同詮釋。
+- **劃界（boundary-drawing）**：模型對層級本身有分歧，研究者須回到決策樹判準，決定分類界線。
+
+| 審閱佇列 | 對象 | 本輪列數 |
+|---|---|---:|
+| Stage A | `rough_consensus` | 168 |
+| Stage B | `majority_consensus`、`no_consensus`、`incomplete` | 8 |
+| Stage D | 暫緩（`deferred`）案件複審 | 0 |
+
+先審 Stage A，是因為既有共識較多；這不保證每一案都較容易。每案可採用某一模型的編碼（`1`–`3`）、手動改寫（`e`）、暫緩（`d`）或略過（`s`）。`rough_consensus` 僅列為待審，不自動定案；接受共同層級也不等於同意某一模型的能動機制或秩序取向。
+
+`consensus_level`（模型是否一致）與 `resolution_status`（案件如何定案：`auto_accepted`、`pending_review`、`human_resolved`、`deferred`）分開記錄。因此裁決後仍保留原始分歧：各模型的預測列於裁決檔，分歧欄位記於 `disagreement_fields`。欄位與分類合法性則由腳本在裁決與存檔時檢查。
+
+本輪的實際情形：
+
+- 196 個主權國家在三模型間的層級全數一致，故 Stage B 的 8 列皆為佔位列（`TERRITORY` 與 `AGGREGATE` 之分），**尚無任何國家進入模型間的劃界審閱**。
+- 紐西蘭、比利時、亞塞拜然的改判發生在 Stage A：研究者以手動改寫變更了三模型一致的層級。此屬研究者與模型之間的劃界，應與跨界協調分開陳述。
+
+### 模型間一致性（裁決前）
+
+| 欄位 | Fleiss' κ（全部 262 列） | Fleiss' κ（主權國家 196 列） |
+|---|---:|---:|
+| `power_tier` | 0.97 | 1.00 |
+| `agency_mechanism` | 0.87 | 0.66 |
+| `order_orientation` | 0.43 | 0.03 |
+
+解讀時須注意：
+
+- **層級的高一致性反映規則遵循，不代表效度。** 編碼本已逐一列出 `SP` 至 `MP3` 的多數國家代碼，模型主要是在查表套用。
+- **秩序取向在主權國家上幾近隨機一致。** Claude 將 123 國歸為避險橋樑派；Copilot 歸 169 國；Gemini 則將 169 國歸為現狀核心派。可能原因是編碼本僅列舉例子，未規定未列名國家如何判定。此欄目前應視為暫定。
+
+### 偏離模型共識的人工改寫
+
+三個模型均將下列國家歸為 `ROW_SOVEREIGN`，研究者改判如下：
+
+| 國家 | 改判 | 子類別 |
+|---|---|---|
+| 紐西蘭（NZL） | `MP2_PRINCIPAL` | Regional + Domain (CPTTP and APEC) |
+| 比利時（BEL） | `MP3_CRITICAL` | Frontline & Tech Chokepoint |
+| 亞塞拜然（AZE） | `MP3_CRITICAL` | Emerging Node |
+
+這三項超出 v1.2 的列舉名單與量化門檻，應於下一版編碼本補上判準。
+
+### 限制
+
+- 僅單輪編碼；模型版本與執行參數未系統記錄。
+- 未建立人工獨立編碼的黃金標準（gold standard），故無法報告準確率。
+- 編碼本 Step 1 依賴的 `entity_type` 欄位在資料檔中不存在。

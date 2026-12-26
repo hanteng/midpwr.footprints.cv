@@ -91,6 +91,8 @@ website:
           href: middlep/Principal-Powers/index.qmd
         - text: "💪中關強權🔑"
           href: middlep/Critical-Middle-Powers/index.qmd
+        - text: "分類法"
+          href: middlep/methodology.qmd
       - text: "🫨中等強權（可視化）"
         href: bang-interactive.qmd
       - section: "🌐《攏中道五慧》"
