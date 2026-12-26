@@ -3,7 +3,7 @@ title-block-banner: false
 toc: false
 ---
 
-# 🤗歡迎來到智能國師《攏中道》
+# 🤗 歡迎來到智能國師《攏中道》
 
 * 安身立命優先，[中美經](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E7%BE%8E%E5%9B%BD)〜聯體煎熬，就問你，在這**變局**，有何所依？
 * 中等強權探討，疑美中〜情結絞痛，就問己，在這**亂世**，[如何選擇](posts/poem-center-cannot-hold/index.qmd#choose)？
@@ -18,6 +18,7 @@ toc: false
 ::: {.column width="70%" .px-3}
 
 依網站探索者的背景與需要，🤓智能國師 《攏中道》有以下三條導航路線：
+
 ## 💡 平易近人科普
 
 ### ❓ 與我何干？
@@ -51,7 +52,6 @@ toc: false
 - 💼 **JI/JQ 101 〜 求職智能**（Job-seeking Intelligence）：為啥人類**智能分工**起來，**求職**的安排可以這麼的複雜，亦能那樣的簡化？圖的是「求**不燒腦**」誰的圓融（若不是圓滿）？
     
 - 🙏 **HI/HQ 101 〜 求全智能**（Holistic Intelligence）：為啥就算自己個人的伴侶和工作有下落了，帝王的「駕馭」與探索家的「導航」組合，會有這麼多不同的**求全**慾求？從求帝國版圖的全，到求保全屍或全家的全；從求宗教的圓滿，到求科學的完滿（completeness）？
-    
 
 最終，「駕馭」與「導航」能力，自己到底有多少安排自己好被安排的部分呢？
 
@@ -64,9 +64,9 @@ toc: false
 
 ::: {.column width="30%" .px-3}
 <!-- Layout Fig 智能國師波蘭球 -->
-:::{#fig-index-iconball fig-cap="智能國師波蘭球"}
+::::{#fig-index-iconball fig-cap="智能國師波蘭球"}
 ![](/images/Zhuge.gif)
-:::
+::::
 本站吉祥物迷因：智能國師波蘭球，仿諸葛孔明的漫畫風。
 
 :::

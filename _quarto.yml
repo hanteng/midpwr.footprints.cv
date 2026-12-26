@@ -40,21 +40,23 @@ website:
     logo: "images/bang.svg"
     #title: "地緣智能<br/>新框架"
     left:
-      # 1. 實力紮根 (MIDDLEP)
-      - text: "㈠🔑<br/>國力" # "㈠🔑國策能力"
-        file: middlep/index.qmd
-      # 2. 攏中之謀 (MOU)
-      - text: "㈡♞<br/>縱横" # "㈡♞謀略縱横"
-        file: mou/index.qmd
-      # 3. 攏中之智 (AI)
-      - text: "㈢🦾<br/>鏈網" # "㈢🦾智能鏈網"
-        file: ai/index.qmd
-      # 4. 攏中之和 (ALIGNMENT)
-      - text: "㈣🤝<br/>對齊" # "㈣🤝對齊和盟"
-        file: alignment/index.qmd
-      # 5. 攏中之道 (DAO)
-      - text: "㈤🗺️<br/>編策" #"㈤🗺️架構編策"
-        file: dao/index.qmd
+      # # 1. 實力紮根 (MIDDLEP)
+      # - text: "㈠🔑<br/>國力" # "㈠🔑國策能力"
+      #   file: middlep/index.qmd
+      # # 2. 攏中之謀 (MOU)
+      # - text: "㈡♞<br/>縱横" # "㈡♞謀略縱横"
+      #   file: mou/index.qmd
+      # # 3. 攏中之智 (AI)
+      # - text: "㈢🦾<br/>鏈網" # "㈢🦾智能鏈網"
+      #   file: ai/index.qmd
+      # # 4. 攏中之和 (ALIGNMENT)
+      # - text: "㈣🤝<br/>對齊" # "㈣🤝對齊和盟"
+      #   file: alignment/index.qmd
+      # # 5. 攏中之道 (DAO)
+      # - text: "㈤🗺️<br/>編策" #"㈤🗺️架構編策"
+      #   file: dao/index.qmd
+      - text: "分類法"
+        href: middlep/methodology.qmd
     right:
       - href: about.qmd
         text: "🌌關於"
@@ -75,13 +77,6 @@ website:
         contents:
           - text: "🏴‍☠️中道難攏"
             href: posts/poem-center-cannot-hold/index.qmd 
-      - text: "🤓專家國師（智庫）"
-        href: experts/index.qmd
-        contents:
-        - text: "史學瀚"
-          href: experts/shih-victor.md 
-        - text: "史塔布"
-          href: experts/stubb-alexander.md 
       - text: "🔝超級強權"
         href: middlep/Super-Powers/index.qmd
       - text: "🪸中等強權（含分類）"
@@ -97,18 +92,25 @@ website:
           href: middlep/methodology.qmd
       - text: "🫨中等強權（可視化）"
         href: bang-interactive.qmd
-      - section: "🌐《攏中道五慧》"
+      # - section: "🌐《攏中道五慧》"
+      #   contents:
+      #   - text: "㈠🔑中等強權〜框智"
+      #     href: middlep/index.qmd  
+      #   - text: "㈡♞攏中之謀〜縱横"
+      #     href: mou/index.qmd  
+      #   - text: "㈢🦾攏中之智〜鏈網"
+      #     href: ai/index.qmd  
+      #   - text: "㈣🤝攏中之和〜齊盟"
+      #     href: alignment/index.qmd
+      #   - text: "㈤☯️攏中之道〜編策"
+      #     href: dao/index.qmd
+      - text: "🤓專家國師（智庫）"
+        href: experts/index.qmd
         contents:
-        - text: "㈠🔑中等強權〜框智"
-          href: middlep/index.qmd  
-        - text: "㈡♞攏中之謀〜縱横"
-          href: mou/index.qmd  
-        - text: "㈢🦾攏中之智〜鏈網"
-          href: ai/index.qmd  
-        - text: "㈣🤝攏中之和〜齊盟"
-          href: alignment/index.qmd
-        - text: "㈤☯️攏中之道〜編策"
-          href: dao/index.qmd
+        - text: "史學瀚"
+          href: experts/shih-victor.md 
+        - text: "史塔布"
+          href: experts/stubb-alexander.md 
       - text: "📜智能國師（含文章）"
         href: posts/index.qmd
       #- section: "📜智能國師（網誌文章）"
