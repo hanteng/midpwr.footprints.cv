@@ -30,7 +30,7 @@ params:
 
 website:
   site-url: https://midpwr.footprints.cv # you must change this appropriately for RSS feeds to work properly
-  title: "智能國師《攏中道》"
+  title: "《攏中道》中等強國 智能國師"
   description: "⁓ Holding Middle Grounds: A Savant Advisor for Seeking Life Opportunities in Turbulent Times。在 AI 完成愛因斯坦測試之前，打造能應對台海問題及中美賽局的「特異能力者」（Savant）智能國師，《攏中道：變局中求活路的智能國師》的網站，記錄整理編排相關方法與資源，並分享個人設計思考與實作規格。"
   # ---------------------------------------------
   # 頂部導航欄 (Navbar)
@@ -123,7 +123,7 @@ website:
         #  href: frameworks-construct.qmd
       #- text: "服務介紹"
       #  href: services.qmd  # 直接指向 .qmd 文件
-      - text: "🌌關於智能國師《攏中道》"
+      - text: "🌌關於《攏中道》中等強國 智能國師"
         href: about.qmd
 
 bibliography: references.bib
