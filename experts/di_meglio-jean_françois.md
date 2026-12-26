@@ -1,8 +1,8 @@
 ---
 title: 迪梅利奧（Jean-François Di Meglio）
 author: 智能國師小助手
-date: 2026-10-07
-image: di-meglio-jean-francois.jpg
+date: 2026-12-07
+image: di_meglio-jean_françois.avif
 categories:
 - 中等強權
 - 地緣政治
