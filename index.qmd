@@ -60,13 +60,12 @@ toc: false
 ## 不設底線實驗
 
 
-:::
-
 ::: {.column width="30%" .px-3}
+
 <!-- Layout Fig 智能國師波蘭球 -->
-::::{#fig-index-iconball fig-cap="智能國師波蘭球"}
-![](/images/Zhuge.gif)
-::::
+
+![智能國師波蘭球](/images/Zhuge.gif){#fig-index-iconball}
+
 本站吉祥物迷因：智能國師波蘭球，仿諸葛孔明的漫畫風。
 
 :::
