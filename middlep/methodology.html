@@ -465,7 +465,9 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#共識優先區辨邊界的裁決設計" id="toc-共識優先區辨邊界的裁決設計" class="nav-link" data-scroll-target="#共識優先區辨邊界的裁決設計">共識優先、區辨邊界的裁決設計</a></li>
   <li><a href="#模型間一致性裁決前" id="toc-模型間一致性裁決前" class="nav-link" data-scroll-target="#模型間一致性裁決前">模型間一致性（裁決前）</a></li>
   <li><a href="#偏離模型共識的人工改寫" id="toc-偏離模型共識的人工改寫" class="nav-link" data-scroll-target="#偏離模型共識的人工改寫">偏離模型共識的人工改寫</a></li>
+  <li><a href="#全球價值鏈gvc的地緣經濟補充判準" id="toc-全球價值鏈gvc的地緣經濟補充判準" class="nav-link" data-scroll-target="#全球價值鏈gvc的地緣經濟補充判準">全球價值鏈（GVC）的地緣經濟補充判準</a></li>
   <li><a href="#限制" id="toc-限制" class="nav-link" data-scroll-target="#限制">限制</a></li>
+  <li><a href="#後續工作gvc-量化門檻與網絡節點中心性to-do" id="toc-後續工作gvc-量化門檻與網絡節點中心性to-do" class="nav-link" data-scroll-target="#後續工作gvc-量化門檻與網絡節點中心性to-do">後續工作：GVC 量化門檻與網絡節點中心性（To-Do）</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -740,6 +742,15 @@ ul.task-list li input[type="checkbox"] {
 </table>
 <p>這三項超出 v1.2 的列舉名單與量化門檻，應於下一版編碼本補上判準。</p>
 </section>
+<section id="全球價值鏈gvc的地緣經濟補充判準" class="level3">
+<h3 class="anchored" data-anchor-id="全球價值鏈gvc的地緣經濟補充判準">全球價值鏈（GVC）的地緣經濟補充判準</h3>
+<p>為強化「中『關』強權（<code>MP3_CRITICAL</code>）」與區域節點的實證判準，本研究擬引入全球價值鏈（Global Value Chains, GVC）的地緣經濟指標，作為判定中等強權的補充路徑。相較於傳統總體經濟規模（如名目 GDP），GVC 透過跨國投入產出表（ICIO）衡量各國在跨國生產網絡中的結構性位置與不對稱依賴程度：</p>
+<ol type="1">
+<li><strong>前向參與度（Forward Participation）</strong>：衡量一國出口中包含的本國附加價值，有多少被貿易夥伴進一步加工並再出口。高前向參與度（如關鍵能源、稀有礦產或核心智財零組件供應國）反映「上游樞紐（Upstream Chokepoint）」能力，具備影響全球供應鏈穩定性的結構性權力。</li>
+<li><strong>後向參與度（Backward Participation）</strong>：衡量一國出口商品中所含的進口中間財比重，反映其作為「下游組裝與整合樞紐（Downstream Hub）」的深度整合程度。</li>
+</ol>
+<p>後續編碼本修訂時，可參照 <a href="https://oecd.org">OECD 附加價值貿易資料庫（TiVA）</a>、<a href="https://wto.org">WTO 全球價值鏈儀表板</a> 以及 <a href="https://worldbank.org">世界銀行 WITS 全球價值鏈資料庫</a> 之量化指標。透過交叉比對各國的 GVC 參與率與附加價值絕對規模，研究者能更客觀地辨識出雖無龐大軍事或人口規模、卻憑藉關鍵供應鏈節點地位發揮系統性影響力的實質中等強權。</p>
+</section>
 <section id="限制" class="level3">
 <h3 class="anchored" data-anchor-id="限制">限制</h3>
 <ul>
@@ -747,6 +758,18 @@ ul.task-list li input[type="checkbox"] {
 <li>未建立人工獨立編碼的黃金標準（gold standard），故無法報告準確率。</li>
 <li>編碼本 Step 1 依賴的 <code>entity_type</code> 欄位在資料檔中不存在。</li>
 </ul>
+</section>
+<section id="後續工作gvc-量化門檻與網絡節點中心性to-do" class="level3">
+<h3 class="anchored" data-anchor-id="後續工作gvc-量化門檻與網絡節點中心性to-do">後續工作：GVC 量化門檻與網絡節點中心性（To-Do）</h3>
+<p>為消除人工改寫的主觀性並完善下一版編碼本（<code>v1.3</code>），後續研究將針對 <code>MP3_CRITICAL</code>（中「關」強權）建立可操作的 GVC 量化門檻與網絡結構指標：</p>
+<ol type="1">
+<li><strong>雙軸量化門檻（相對參與率 × 絕對規模）</strong>：單看參與率易將缺乏系統影響力的微型經濟體納入，故須設定雙重篩選條件：
+<ul>
+<li><strong>上游關鍵樞紐（Upstream Chokepoint）</strong>：前向參與率（Forward Participation）高於全球前 25%（或 &gt; 30%），且其特定關鍵部門（如能源、關鍵礦產、半導體）之國內附加價值（DVA）占全球該部門出口總額達一定系統性門檻（如 &gt; 2%）。</li>
+<li><strong>下游整合樞紐（Downstream Hub）</strong>：後向參與率（Backward Participation）高於全球前 25%（或 &gt; 35%），且製造業中間財進口絕對金額位居區域前段，顯示其具備區域生產網絡的關鍵組裝地位。</li>
+</ul></li>
+<li><strong>GVC 網絡節點係數（Network Node Centrality）</strong>：運用跨國投入產出表（ICIO）建構有向加權貿易網絡，計算各國的<strong>特徵向量中心性（Eigenvector Centrality）</strong>與<strong>中介中心性（Betweenness Centrality）</strong>。高「中介中心性」可直接量化一國作為「咽喉守門人（Chokepoint Gatekeeper）」或「避險橋樑（Hedging Bridge）」的結構性不可替代性，作為區辨 <code>MP3_CRITICAL</code> 與 <code>ROW_SOVEREIGN</code> 的客觀依據。</li>
+</ol>
 
 
 </section>
