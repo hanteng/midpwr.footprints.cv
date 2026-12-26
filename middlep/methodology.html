@@ -302,7 +302,7 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">🌌關於</span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/hanteng/frmMiddle"> <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/hanteng/midpwr.footprints.cv"> <i class="bi bi-github" role="img">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -468,6 +468,10 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#全球價值鏈gvc的地緣經濟補充判準" id="toc-全球價值鏈gvc的地緣經濟補充判準" class="nav-link" data-scroll-target="#全球價值鏈gvc的地緣經濟補充判準">全球價值鏈（GVC）的地緣經濟補充判準</a></li>
   <li><a href="#限制" id="toc-限制" class="nav-link" data-scroll-target="#限制">限制</a></li>
   <li><a href="#後續工作gvc-量化門檻與網絡節點中心性to-do" id="toc-後續工作gvc-量化門檻與網絡節點中心性to-do" class="nav-link" data-scroll-target="#後續工作gvc-量化門檻與網絡節點中心性to-do">後續工作：GVC 量化門檻與網絡節點中心性（To-Do）</a></li>
+  <li><a href="#邊界案例測試gvc-量化門檻實證檢驗v1.3-草案評估" id="toc-邊界案例測試gvc-量化門檻實證檢驗v1.3-草案評估" class="nav-link" data-scroll-target="#邊界案例測試gvc-量化門檻實證檢驗v1.3-草案評估">邊界案例測試：GVC 量化門檻實證檢驗（v1.3 草案評估）</a>
+  <ul class="collapse">
+  <li><a href="#測試結論與編碼本修訂啟示" id="toc-測試結論與編碼本修訂啟示" class="nav-link" data-scroll-target="#測試結論與編碼本修訂啟示">測試結論與編碼本修訂啟示</a></li>
+  </ul></li>
   </ul></li>
   </ul>
 </nav>
@@ -770,8 +774,61 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 <li><strong>GVC 網絡節點係數（Network Node Centrality）</strong>：運用跨國投入產出表（ICIO）建構有向加權貿易網絡，計算各國的<strong>特徵向量中心性（Eigenvector Centrality）</strong>與<strong>中介中心性（Betweenness Centrality）</strong>。高「中介中心性」可直接量化一國作為「咽喉守門人（Chokepoint Gatekeeper）」或「避險橋樑（Hedging Bridge）」的結構性不可替代性，作為區辨 <code>MP3_CRITICAL</code> 與 <code>ROW_SOVEREIGN</code> 的客觀依據。</li>
 </ol>
+</section>
+<section id="邊界案例測試gvc-量化門檻實證檢驗v1.3-草案評估" class="level3">
+<h3 class="anchored" data-anchor-id="邊界案例測試gvc-量化門檻實證檢驗v1.3-草案評估">邊界案例測試：GVC 量化門檻實證檢驗（v1.3 草案評估）</h3>
+<p>為驗證前述雙軸量化門檻（相對參與率 × 絕對規模／部門市占率）與網絡中心性指標的可行性，以下結合 <a href="https://data-explorer.oecd.org/?tm=TIVA">OECD 附加價值貿易資料庫（TiVA 2026 版）</a> 與 <a href="https://stats.wto.org/dashboard/gvc_en.html">WTO 全球價值鏈儀表板</a> 之基準特徵，針對四個關鍵邊界案例（Edge Cases）進行壓力測試：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">經濟體</th>
+<th style="text-align: left;">雙軸量化特徵（OECD TiVA / WTO 基準）</th>
+<th style="text-align: left;">網絡中心性特徵（ICIO 拓撲）</th>
+<th style="text-align: left;">測試結果與分類建議（<code>v1.3</code>）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>台灣（TWN）</strong></td>
+<td style="text-align: left;"><strong>上游＋下游雙高型</strong>：前向參與率逾 30%，且電子光學（ISIC C26）國內附加價值占全球該部門出口比重遠超 2% 系統性門檻；後向參與率亦高（約 30–35%）。</td>
+<td style="text-align: left;"><strong>高特徵向量中心性</strong>：位於全球半導體與資通訊（ICT）生產網絡的核心節點，與美、日、韓、中及東協高度連結。</td>
+<td style="text-align: left;"><strong>通過雙軸與網絡雙重檢驗</strong>，明確歸入 <code>MP3_CRITICAL</code>（科技與供應鏈核心樞紐）。</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>挪威（NOR）</strong></td>
+<td style="text-align: left;"><strong>純上游資源樞紐型</strong>：前向參與率極高（長期高於 35–40%），但後向參與率極低（約 15% 以下）；在歐洲天然氣、海運與低碳鋁／鎳等關鍵原物料部門具高度區域市占。</td>
+<td style="text-align: left;"><strong>區域不對稱依賴節點</strong>：對歐洲能源與工業網絡具高度不可替代性。</td>
+<td style="text-align: left;"><strong>通過上游樞紐門檻</strong>，歸入 <code>MP3_CRITICAL</code>（能源與關鍵原物料節點）。</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>比利時（BEL）</strong></td>
+<td style="text-align: left;"><strong>下游整合與轉運樞紐型</strong>：後向參與率極高（長期逾 35–40%，位居歐盟前段），化工製藥與物流轉運部門之中間財吞吐量龐大。</td>
+<td style="text-align: left;"><strong>高歐陸中介中心性（Betweenness）</strong>：憑藉安特衛普港與歐盟機構區位，連結德、法、荷、英核心工業帶。</td>
+<td style="text-align: left;"><strong>通過下游樞紐與中介中心性門檻</strong>，為先前人工改判 <code>MP3_CRITICAL</code> 提供量化依據。</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>亞塞拜然（AZE）</strong></td>
+<td style="text-align: left;"><strong>高參與率但低系統規模型</strong>：因油氣出口結構，前向參與率高（逾 35%）；惟未納入 OECD TiVA 83 國核心表（須改採 WTO / UNCTAD-Eora 推估），且能源部門占全球總量低於 2% 門檻。</td>
+<td style="text-align: left;"><strong>特定走廊中介中心性</strong>：全球特徵向量中心性低，但在「裏海—南高加索—歐盟」能源管線（南方天然氣走廊）與中間走廊（Middle Corridor）具局部拓撲關鍵性。</td>
+<td style="text-align: left;"><strong>未達全球系統規模門檻，但符合「區域地緣咽喉」例外條款</strong>。建議在 <code>v1.3</code> 增設區域子網絡中介中心性（Regional Sub-graph Betweenness）或實體管線咽喉判準，以保留其 <code>MP3_CRITICAL</code> 地位。</td>
+</tr>
+</tbody>
+</table>
+<section id="測試結論與編碼本修訂啟示" class="level4">
+<h4 class="anchored" data-anchor-id="測試結論與編碼本修訂啟示">測試結論與編碼本修訂啟示</h4>
+<ol type="1">
+<li><strong>避免單一門檻誤殺「地緣走廊型」國家</strong>：台灣、挪威與比利時皆能順利通過「OECD TiVA 雙軸量化門檻」，但亞塞拜然顯示，部分地緣關鍵國的系統影響力來自<strong>特定區域走廊的拓撲咽喉位置</strong>，而非全球總體出口市占。</li>
+<li><strong>補齊非 OECD 經濟體的資料銜接規則</strong>：由於 <a href="https://data-explorer.oecd.org/?tm=TIVA">OECD TiVA 2026 版</a> 涵蓋 83 個主要經濟體，對於未列入的國家（如亞塞拜然），編碼本 <code>v1.3</code> 應明定以 <a href="https://stats.wto.org/dashboard/gvc_en.html">WTO 全球價值鏈儀表板</a>（整合 ADB MRIO）或 <a href="https://worldbank.org">世界銀行 WITS 資料庫</a> 作為標準替代來源。</li>
+</ol>
 
 
+</section>
 </section>
 </section>
 
