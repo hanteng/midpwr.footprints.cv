@@ -82,6 +82,8 @@ website:
           href: experts/shih-victor.md 
         - text: "史塔布"
           href: experts/stubb-alexander.md 
+      - text: "🔝超級強權"
+        href: middlep/Super-Powers/index.qmd
       - text: "🪸中等強權（含分類）"
         href: bang.qmd
         contents:
