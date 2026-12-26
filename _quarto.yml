@@ -61,7 +61,7 @@ website:
       - href: about.qmd
         text: "🌌關於"
       - icon: github
-        href: https://github.com/hanteng/frmMiddle
+        href: https://github.com/hanteng/midpwr.footprints.cv
       - icon: twitter
         href: https://twitter.com/hanteng
   # 1. PRIMARY NAVIGATION (Left Sidebar/TOC)
