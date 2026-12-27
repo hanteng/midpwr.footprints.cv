@@ -69,10 +69,10 @@ tags:
 <script type="importmap">
 {
   "imports": {
-    "three": "[https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js](https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js)",
-    "three/addons/": "[https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/](https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/)",
-    "d3": "[https://cdn.jsdelivr.net/npm/d3@7/+esm](https://cdn.jsdelivr.net/npm/d3@7/+esm)",
-    "topojson-client": "[https://cdn.jsdelivr.net/npm/topojson-client@3/+esm](https://cdn.jsdelivr.net/npm/topojson-client@3/+esm)"
+    "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/",
+    "d3": "https://cdn.jsdelivr.net/npm/d3@7/+esm",
+    "topojson-client": "https://cdn.jsdelivr.net/npm/topojson-client@3/+esm"
   }
 }
 </script>
