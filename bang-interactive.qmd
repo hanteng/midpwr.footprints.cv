@@ -91,9 +91,9 @@ const GLOBE_CONFIG = {
   RADIUS: 200,
   CAMERA_DISTANCE: 200 * 2.6, // 520
   CLOSE_DISTANCE: 200 * 1.2,  // 240
-  TOPO_URL: "[https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json](https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json)",
-  ISO_MAP_URL: "[https://midpwr.footprints.cv/resources/iso_map.json](https://midpwr.footprints.cv/resources/iso_map.json)",
-  SAT_TEXTURE_URL: "[https://midpwr.footprints.cv/images/earth-blue-marble-maritime.png](https://midpwr.footprints.cv/images/earth-blue-marble-maritime.png)",
+  TOPO_URL: "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+  ISO_MAP_URL: "https://midpwr.footprints.cv/resources/iso_map.json",
+  SAT_TEXTURE_URL: "https://midpwr.footprints.cv/images/earth-blue-marble-maritime.png",
 };
 
 const { RADIUS, SAT_TEXTURE_URL, TOPO_URL, ISO_MAP_URL, CAMERA_DISTANCE, CLOSE_DISTANCE } = GLOBE_CONFIG;
