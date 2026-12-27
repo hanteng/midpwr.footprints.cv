@@ -68,7 +68,7 @@ toc: false
 
 ::::{#fig-index-iconball fig-cap="智能國師波蘭球"}
 
-<img src="/images/Zhuge.gif" />
+<img src="/images/zhuge.gif" />
 
 ::::
 本站吉祥物迷因：智能國師波蘭球，仿諸葛孔明的漫畫風。
